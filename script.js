@@ -299,9 +299,12 @@
   }
 
   /* ------------------------------------------------------------------------
-     8. FAQ Accordion
+     8. FAQ Accordion & Category Filter
      ------------------------------------------------------------------------ */
   const faqTriggers = Array.from(document.querySelectorAll('.faq-trigger'));
+  const faqFilterBtns = Array.from(document.querySelectorAll('[data-faq-filter]'));
+  const faqItems = Array.from(document.querySelectorAll('[data-faq-cat]'));
+  const faqGroups = Array.from(document.querySelectorAll('[data-faq-group]'));
 
   faqTriggers.forEach((trigger) => {
     trigger.addEventListener('click', () => {
@@ -312,6 +315,20 @@
       const isExpanded = trigger.getAttribute('aria-expanded') === 'true';
       trigger.setAttribute('aria-expanded', String(!isExpanded));
       panel.hidden = isExpanded;
+    });
+  });
+
+  faqFilterBtns.forEach((btn) => {
+    btn.addEventListener('click', () => {
+      const filter = btn.dataset.faqFilter;
+      faqFilterBtns.forEach((b) => b.classList.toggle('is-active', b === btn));
+
+      faqItems.forEach((item) => {
+        item.hidden = filter !== 'all' && item.dataset.faqCat !== filter;
+      });
+      faqGroups.forEach((heading) => {
+        heading.hidden = filter !== 'all' && heading.dataset.faqGroup !== filter;
+      });
     });
   });
 
