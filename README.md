@@ -1,4 +1,4 @@
-# CITATIONFORGE — Website
+# CiteAnvil — Website
 
 **Tagline:** *Be the Answer. Earn the Citation.*  
 **Positioning:** An international Search Visibility and Optimisation Agency helping businesses improve discoverability across traditional search engines, AI-powered search experiences, and local search.
@@ -6,7 +6,7 @@
 ## Project Structure
 
 - `index.html` — Semantic HTML5 document containing all agency website sections (including the dedicated Google Business Profile & Local Search Optimization service section, expanded service packages, and 16-question AI & GBP FAQ), inline SVG brand marks/illustrations, and accessible ARIA attributes.
-- `styles.css` — Custom CSS design system implementing the CITATIONFORGE color palette (`#102D25`, `#D5A64A`, `#F7F5EF`, `#202522`, `#287A5B`), `Space Grotesk` + `Inter` typography, responsive layouts, and reduced-motion support.
+- `styles.css` — Custom CSS design system implementing the CiteAnvil color palette (`#102D25`, `#D5A64A`, `#F7F5EF`, `#202522`, `#287A5B`), `Space Grotesk` + `Inter` typography, responsive layouts, and reduced-motion support.
 - `script.js` — Vanilla JavaScript handling navigation drawer controls, scroll-spy active links, hero methodology tabs, package/service pre-fill, sample work filtering, sample architecture modal, FAQ category filtering and accordion controls, local enquiry brief validation/export, and scroll reveal animations.
 - `README.md` — Project documentation and deployment guide.
 
@@ -36,7 +36,7 @@
 ## Transparency & Content Standards
 
 - **Sample Projects:** All portfolio entries (*Meridian Ledger*, *Vespera Advisory*, *Kestrel Acoustic*) are explicitly labeled as **Sample Work / Demonstration Concepts** created to illustrate architecture and methodology—not client engagements or claimed client results.
-- **No Guarantees:** The site explicitly notes that search algorithms, Google Business Profile verification decisions, and generative AI models are external systems and that CitationForge never guarantees Google rankings, AI citations, leads, verification, traffic, or revenue.
+- **No Guarantees:** The site explicitly notes that search algorithms, Google Business Profile verification decisions, and generative AI models are external systems and that CiteAnvil never guarantees Google rankings, AI citations, leads, verification, traffic, or revenue.
 - **Contact Form Behavior:** Because this is a static website with no backend server configured, submitting the enquiry form validates inputs client-side and produces a formatted, copyable enquiry brief instead of transmitting data to a server.
 
 ## Deploying to GitHub Pages
