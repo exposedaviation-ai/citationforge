@@ -426,7 +426,7 @@
 
       const normalizedUrl = normalizeUrl(urlVal);
       const briefText = [
-        'CITATIONFORGE — ENQUIRY BRIEF',
+        'CiteAnvil — ENQUIRY BRIEF',
         '========================================',
         `Name:           ${nameVal}`,
         `Work Email:     ${emailVal}`,
