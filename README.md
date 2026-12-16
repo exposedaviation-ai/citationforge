@@ -61,3 +61,19 @@ python -m http.server 8080
 ```
 
 Then visit `http://localhost:8080`.
+
+
+## AI Automation & Business Systems Expansion (Preview Branch)
+
+The feature/ai-automation-expansion branch adds a second CiteAnvil service division:
+- ai-automation.html: dedicated AI Automation & Business Systems landing page.
+- automation.css and automation.js: page-specific presentation and navigation behaviour.
+- automation-demos.html: three browser-based demonstrations.
+- automation-demos.css and automation-demos.js: demonstration styling and local interactions.
+- docs/AI-AUTOMATION-STRATEGY.md: service architecture, target market, production principles and launch gates.
+
+The demonstrations are simulations only. They use deterministic sample logic and do not call an AI model, connect to a CRM, send messages, store leads or execute external actions. Do not market them as production integrations.
+
+The existing homepage enquiry form remains a client-side brief generator. It does not transmit enquiries to CiteAnvil. A secure server-side submission endpoint and privacy notice are required before collecting customer information online.
+
+The expansion is prepared on a preview branch and should be reviewed and tested before merge or deployment.
