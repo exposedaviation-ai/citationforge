@@ -1,63 +1,55 @@
-# CiteAnvil — Website
+# CiteAnvil — AI Visibility & Intelligent Automation
 
-**Tagline:** *Be the Answer. Earn the Citation.*  
-**Positioning:** An international Search Visibility and Optimisation Agency helping businesses improve discoverability across traditional search engines, AI-powered search experiences, and local search.
+**Positioning:** CiteAnvil helps ambitious businesses become more discoverable and operate more efficiently through AI search visibility and intelligent business automation.
 
-## Project Structure
+## Business architecture
 
-- `index.html` — Semantic HTML5 document containing all agency website sections (including the dedicated Google Business Profile & Local Search Optimization service section, expanded service packages, and 16-question AI & GBP FAQ), inline SVG brand marks/illustrations, and accessible ARIA attributes.
-- `styles.css` — Custom CSS design system implementing the CiteAnvil color palette (`#102D25`, `#D5A64A`, `#F7F5EF`, `#202522`, `#287A5B`), `Space Grotesk` + `Inter` typography, responsive layouts, and reduced-motion support.
-- `script.js` — Vanilla JavaScript handling navigation drawer controls, scroll-spy active links, hero methodology tabs, package/service pre-fill, sample work filtering, sample architecture modal, FAQ category filtering and accordion controls, local enquiry brief validation/export, and scroll reveal animations.
-- `README.md` — Project documentation and deployment guide.
+CiteAnvil has two service divisions:
 
-## Brand & Design System
+1. **AI Search Visibility** — AI visibility audits, AEO/GEO, technical SEO, structured data, website authority, Google Business Profile and local search optimisation. The existing AI Visibility Auditor remains a distinct product and its audit data, scoring logic and crawler are not replaced by the automation work.
+2. **AI Automation & Business Systems** — AI-assisted customer support, lead management, CRM and sales automation, business process automation, and application/API integrations.
 
-| Token | Hex | Usage |
-| --- | --- | --- |
-| Deep Forest Green | `#102D25` | Primary dark canvas, headings, primary dark controls |
-| Warm Gold | `#D5A64A` | Strategic accents, primary CTA buttons, highlights |
-| Soft Ivory | `#F7F5EF` | Primary light canvas, text on dark surfaces |
-| Charcoal | `#202522` | Body copy on light surfaces |
-| Emerald | `#287A5B` | Secondary accents, active states, verification markers |
+The divisions can be purchased independently or combined where the client needs both discoverability and operational improvements.
 
-- **Headings:** `Space Grotesk` (via Google Fonts, with system fallback)
-- **Body:** `Inter` (via Google Fonts, with system fallback)
+## Website structure
 
-## Core Services & Packages Included
+- `index.html` — Main CiteAnvil website and division overview.
+- `ai-automation/index.html` — Dedicated AI Automation service landing page.
+- `ai-automation/demos/index.html` — Three interactive, browser-based demonstrations.
+- `ai-automation/automation.css` — Landing page and demonstration styling.
+- `ai-automation/automation.js` — Local consultation brief builder.
+- `ai-automation/demos/demos.js` — Demo interactions and local browser storage.
 
-- **Services:** AI Search Visibility Audits, Answer Engine Optimization (AEO), Generative Engine Optimization (GEO), Website SEO and Content Optimization, Technical SEO and Structured Data, Google Business Profile Setup & Local Search Optimization, Local Search Optimization, and AI Search Visibility Monitoring.
-- **Dedicated GBP Service Section:** Covers Eligibility Assessment (verifying in-person customer contact during stated hours; excluding online-only businesses), Profile Creation & Claiming, Profile Optimization, Reviews & Reputation, Local SEO Integration, and Ongoing Optimization—strictly aligned with Google's official eligibility and representation policies, never collecting Google passwords or verification codes, and separating optimization from guaranteed rankings.
-- **Working Process & Contact Options:** Includes GBP eligibility assessment and profile optimisation in the 4-stage process and provides `Google Business Profile Setup & Local Search Optimization` as a direct enquiry option.
+## Demonstration systems
 
-1. **AI Visibility Audit** — `$149` one-time (website, technical SEO, AEO/GEO, schema, brand authority, AI discoverability, GBP eligibility assessment, basic GBP audit for eligible businesses, prioritized recommendations)
-2. **AI Visibility Growth** — `$499` one-time project (website optimization & agreed implementation up to 5 priority pages, AEO/GEO improvements, technical & structured data improvements, eligible GBP setup/optimization, local search improvements, final implementation report)
-3. **AI Visibility Partner** — `$750/month` (ongoing website visibility optimization, AEO/GEO content strategy, eligible GBP maintenance, review management guidance, local search monitoring, monthly reporting, continuous improvement recommendations—with clearly defined monthly limits)
+1. **AI Lead Management** — Captures sample leads, applies transparent qualification rules, tracks status and creates a follow-up queue.
+2. **AI Customer Support Assistant** — Retrieves answers from a controlled demonstration knowledge base and creates an escalation ticket when it cannot confidently answer.
+3. **Business Workflow Automation** — Simulates a new-enquiry workflow with validation, conditional routing, record creation, notification and follow-up actions.
 
-## Transparency & Content Standards
+### Demo and production boundary
 
-- **Sample Projects:** All portfolio entries (*Meridian Ledger*, *Vespera Advisory*, *Kestrel Acoustic*) are explicitly labeled as **Sample Work / Demonstration Concepts** created to illustrate architecture and methodology—not client engagements or claimed client results.
-- **No Guarantees:** The site explicitly notes that search algorithms, Google Business Profile verification decisions, and generative AI models are external systems and that CiteAnvil never guarantees Google rankings, AI citations, leads, verification, traffic, or revenue.
-- **Contact Form Behavior:** Because this is a static website with no backend server configured, submitting the enquiry form validates inputs client-side and produces a formatted, copyable enquiry brief instead of transmitting data to a server.
+The demonstrations are interactive prototypes. Demo records are stored locally in the visitor's browser and are not transmitted to CiteAnvil or any external service. The support assistant uses a curated knowledge base and deterministic retrieval in this static demonstration; it does not call a live language model. Workflow notifications and CRM updates are simulated. Production deployments require secure server-side integrations, client-specific credentials, access controls, logging, error handling, testing and an agreed data-retention policy.
 
-## Deploying to GitHub Pages
+## Design system
 
-This project uses pure HTML, CSS, and vanilla JavaScript with relative asset paths (`./styles.css`, `./script.js`), so it deploys directly on GitHub Pages with no build step:
+The existing forest green, warm gold, ivory and charcoal palette is retained. Typography remains Space Grotesk and Inter. The AI Automation division uses the same visual system with a distinct operational-systems layout.
 
-1. Push `index.html`, `styles.css`, `script.js`, and `README.md` to your GitHub repository.
-2. Open **Settings → Pages** in your GitHub repository.
-3. Under **Build and deployment**, select **Deploy from a branch** and choose your main branch (`/` root).
-4. Save and visit the published GitHub Pages URL.
+## Existing AI Visibility Auditor
 
-## Connecting a Contact Form Backend Later
+The existing AI Visibility Auditor, crawler backend, audit scoring, migration routines and saved audit storage are outside the scope of this website expansion. Do not rename or alter its existing storage keys or migration functions as part of the automation work.
 
-When you are ready to accept live submissions, update the `<form id="enquiry-form">` action/handler in `index.html` and `script.js` to post to your own serverless endpoint, email relay, or self-hosted form processor, and update the static preview disclosure banners accordingly.
+## Deployment
 
-## Local Preview
+The site remains a static HTML/CSS/JavaScript GitHub Pages website. No build step is required. Relative asset paths are used so the site works both at the repository Pages path and on a future custom domain.
 
-Open `index.html` directly in a browser or serve the folder locally with any static file server:
+1. Push the repository files to the configured deployment branch.
+2. GitHub Pages publishes the static website from the configured branch and folder.
+3. Verify the homepage, `/ai-automation/`, and `/ai-automation/demos/` routes after deployment.
 
-```bash
-python -m http.server 8080
-```
+## Existing visibility packages
 
-Then visit `http://localhost:8080`.
+- AI Visibility Audit — $149 one-time.
+- AI Visibility Growth — $499 one-time project.
+- AI Visibility Partner — $750/month.
+
+These packages remain separate from automation implementation and managed automation pricing. Automation pricing should be scoped after discovery and delivery-cost validation.
