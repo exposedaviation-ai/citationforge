@@ -2058,3 +2058,13 @@ html.js-enabled .reveal.is-visible {
 .division-card-automation ul { color: var(--ink-on-dark); }
 .division-note { margin: 1.1rem 0 0; color: var(--ink-muted); font-size: .88rem; text-align: center; }
 @media (max-width: 680px) { .division-grid { grid-template-columns: 1fr; } }
+
+
+/* Premium AI & Digital Growth positioning and portfolio */
+.division-grid{grid-template-columns:repeat(3,minmax(0,1fr));align-items:stretch}
+.division-card-digital{background:#f1eee6;border-color:rgba(16,45,37,.18)}
+.division-card-digital .division-index{color:#8a6424}
+.division-card-digital p{color:var(--ink-muted)}
+.portfolio-link-row{display:flex;justify-content:center;margin-top:1.4rem}
+@media(max-width:1024px){.division-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:680px){.division-grid{grid-template-columns:1fr}}
