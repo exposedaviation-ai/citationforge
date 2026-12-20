@@ -23,6 +23,7 @@ async function sendNotification(env, lead) {
     body: JSON.stringify({
       from: env.EMAIL_FROM,
       to: [env.NOTIFY_EMAIL],
+      reply_to: lead.workEmail,
       subject: `New CiteAnvil enquiry: ${lead.fullName}`,
       html: `<h2>New website enquiry</h2><p><b>Name:</b> ${e(lead.fullName)}</p><p><b>Email:</b> ${e(lead.workEmail)}</p><p><b>Website:</b> ${e(lead.websiteUrl)}</p><p><b>Service:</b> ${e(lead.package)}</p><p><b>Markets:</b> ${e(lead.primaryMarket || "Not specified")}</p><p><b>Project context:</b></p><p>${e(lead.projectNotes).replace(/\n/g, "<br>")}</p><p>Lead ID: ${lead.id}</p>`
     })
