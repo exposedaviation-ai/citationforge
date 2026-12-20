@@ -35,8 +35,11 @@ export async function onRequestPost({ request, env }) {
   if (!sameOrigin(request)) return json({ error: "Request origin not allowed." }, 403);
   if (!env.DB) return json({ error: "Enquiry service is not configured yet." }, 503);
 
+  const contentLength = Number(request.headers.get("Content-Length") || 0);
+  if (contentLength > 12000) return json({ error: "The enquiry is too large. Please shorten the message and try again." }, 413);
   let body;
   try { body = await request.json(); } catch { return json({ error: "Please submit a valid enquiry." }, 400); }
+  if (!body || typeof body !== "object" || Array.isArray(body)) return json({ error: "Please submit a valid enquiry." }, 400);
 
   // Quiet honeypot for basic automated spam.
   if (String(body.companyFax || "").trim()) return json({ ok: true, message: "Thank you. Your enquiry has been received." }, 201);
