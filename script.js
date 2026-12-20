@@ -379,7 +379,7 @@
   }
 
   if (enquiryForm) {
-    enquiryForm.addEventListener('submit', (event) => {
+    enquiryForm.addEventListener('submit', async (event) => {
       event.preventDefault();
 
       let hasErrors = false;
@@ -393,30 +393,22 @@
       if (nameVal.length < 2) {
         setFieldError(fullNameInput, errorFullName, 'Please enter your full name.');
         hasErrors = true;
-      } else {
-        setFieldError(fullNameInput, errorFullName, '');
-      }
+      } else setFieldError(fullNameInput, errorFullName, '');
 
       if (!isValidEmail(emailVal)) {
         setFieldError(workEmailInput, errorWorkEmail, 'Please enter a valid work email address.');
         hasErrors = true;
-      } else {
-        setFieldError(workEmailInput, errorWorkEmail, '');
-      }
+      } else setFieldError(workEmailInput, errorWorkEmail, '');
 
       if (!isValidHttpUrl(urlVal)) {
         setFieldError(websiteUrlInput, errorWebsiteUrl, 'Please enter a valid website domain or URL (e.g. https://example.com).');
         hasErrors = true;
-      } else {
-        setFieldError(websiteUrlInput, errorWebsiteUrl, '');
-      }
+      } else setFieldError(websiteUrlInput, errorWebsiteUrl, '');
 
       if (notesVal.length < 12) {
         setFieldError(projectNotesInput, errorProjectNotes, 'Please share a brief summary of your goals (at least 12 characters).');
         hasErrors = true;
-      } else {
-        setFieldError(projectNotesInput, errorProjectNotes, '');
-      }
+      } else setFieldError(projectNotesInput, errorProjectNotes, '');
 
       if (hasErrors) {
         const firstInvalid = enquiryForm.querySelector('.has-error');
@@ -424,27 +416,57 @@
         return;
       }
 
-      const normalizedUrl = normalizeUrl(urlVal);
-      const briefText = [
-        'CiteAnvil — ENQUIRY BRIEF',
-        '========================================',
-        `Name:           ${nameVal}`,
-        `Work Email:     ${emailVal}`,
-        `Website:        ${normalizedUrl}`,
-        `Package:        ${packageVal}`,
-        `Target Markets: ${marketVal || 'Not specified'}`,
-        '',
-        'Project Context & Goals:',
-        notesVal,
-        '',
-        'Note: Generated locally in static preview mode (no backend configured).'
-      ].join('\n');
+      const submitButton = enquiryForm.querySelector('button[type="submit"]');
+      const originalButtonText = submitButton ? submitButton.textContent : '';
+      if (submitButton) {
+        submitButton.disabled = true;
+        submitButton.textContent = 'Submitting securely…';
+      }
+      if (copyFeedback) copyFeedback.textContent = '';
 
-      if (briefPreview && enquiryOutput) {
-        briefPreview.textContent = briefText;
-        enquiryForm.hidden = true;
-        enquiryOutput.hidden = false;
-        if (copyFeedback) copyFeedback.textContent = '';
+      try {
+        const response = await fetch('/api/enquiries', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({
+            fullName: nameVal,
+            workEmail: emailVal,
+            websiteUrl: normalizeUrl(urlVal),
+            package: packageVal,
+            primaryMarket: marketVal,
+            projectNotes: notesVal,
+            companyFax: document.getElementById('company-fax')?.value || ''
+          })
+        });
+        const result = await response.json().catch(() => ({}));
+        if (!response.ok) throw new Error(result.error || 'We could not submit your enquiry. Please try again.');
+
+        if (briefPreview && enquiryOutput) {
+          briefPreview.textContent = [
+            'CiteAnvil — ENQUIRY RECEIVED',
+            '========================================',
+            result.message || 'Thank you. Your enquiry has been received.',
+            result.reference ? `Reference: ${result.reference}` : '',
+            '',
+            'We have securely recorded your enquiry.'
+          ].filter(Boolean).join('\\n');
+          enquiryForm.hidden = true;
+          enquiryOutput.hidden = false;
+          const badge = enquiryOutput.querySelector('.output-badge');
+          if (badge) badge.textContent = 'Submitted Securely';
+          const heading = enquiryOutput.querySelector('h3');
+          if (heading) heading.textContent = 'Your Enquiry Has Been Received';
+          const note = enquiryOutput.querySelector('.output-note');
+          if (note) note.textContent = 'Your details have been saved securely. You can keep the reference below for your records.';
+        }
+      } catch (error) {
+        const message = error instanceof Error ? error.message : 'Submission failed. Please try again.';
+        window.alert(message);
+      } finally {
+        if (submitButton) {
+          submitButton.disabled = false;
+          submitButton.textContent = originalButtonText;
+        }
       }
     });
   }
