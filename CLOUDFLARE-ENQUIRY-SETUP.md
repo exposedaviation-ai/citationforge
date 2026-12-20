@@ -22,7 +22,7 @@ This implementation adds Cloudflare Pages Functions and D1 without changing the 
    - RATE_LIMIT_SALT (secret): another independent random value.
    - NOTIFY_EMAIL: citeanvil@gmail.com
    - RESEND_API_KEY (secret): API key from Resend.
-   - EMAIL_FROM: a sender address on a domain verified in Resend.
+   - EMAIL_FROM: use `onboarding@resend.dev` for initial testing if the Resend account itself is registered to `citeanvil@gmail.com`. Resend's shared test sender can only deliver to the email address associated with that Resend account.
    - TURNSTILE_SECRET_KEY (secret, optional but recommended after creating a Turnstile widget).
 5. In Cloudflare Zero Trust, create a self-hosted Access application covering `/admin*` and `/api/admin*`. Add an Allow policy for `citeanvil@gmail.com`. This makes the temporary Gmail address the administrator identity at the Cloudflare access layer.
 6. Keep the separate ADMIN_TOKEN enabled as a second application-level protection for the dashboard API.
@@ -31,7 +31,7 @@ This implementation adds Cloudflare Pages Functions and D1 without changing the 
 
 ## Email activation note
 
-The recipient can be the temporary Gmail address. Resend still requires a permitted sender identity. For reliable production delivery, verify a sending domain in Resend and set EMAIL_FROM to that verified address. The final CiteAnvil domain decision can be made later; a separate sending domain can also be used.
+The recipient can be the temporary Gmail address. For initial testing without choosing the final CiteAnvil domain, create the Resend account using `citeanvil@gmail.com`, then use `onboarding@resend.dev` as EMAIL_FROM. Resend restricts that shared test sender to the email address associated with the Resend account. For general production delivery to other recipients, verify a domain in Resend and change EMAIL_FROM to an address on that verified domain. The visitor's email is set as Reply-To on each notification.
 
 ## Front-end
 
