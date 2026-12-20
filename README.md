@@ -19,6 +19,8 @@ The divisions can be purchased independently or combined into a broader digital 
 - `index.html` — Main CiteAnvil website and overview of the three divisions.
 - `ai-automation/index.html` — Dedicated AI Automation service landing page.
 - `ai-automation/demos/index.html` — Three interactive, browser-based demonstrations.
+- `website-design/index.html` — Dedicated Website Design & Development service page.
+- `website-design/web.css` — Website service page styling.
 - `work/index.html` — Selected projects and builds portfolio.
 - `work/work.css` — Portfolio page styling.
 - `styles.css` — Shared design system and responsive styles.
