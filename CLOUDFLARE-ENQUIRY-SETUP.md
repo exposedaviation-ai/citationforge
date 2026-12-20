@@ -24,8 +24,10 @@ This implementation adds Cloudflare Pages Functions and D1 without changing the 
    - RESEND_API_KEY (secret): API key from Resend.
    - EMAIL_FROM: a sender address on a domain verified in Resend.
    - TURNSTILE_SECRET_KEY (secret, optional but recommended after creating a Turnstile widget).
-5. Redeploy the Pages project after adding bindings and variables.
-6. Visit /admin/ and sign in with ADMIN_TOKEN.
+5. In Cloudflare Zero Trust, create a self-hosted Access application covering `/admin*` and `/api/admin*`. Add an Allow policy for `citeanvil@gmail.com`. This makes the temporary Gmail address the administrator identity at the Cloudflare access layer.
+6. Keep the separate ADMIN_TOKEN enabled as a second application-level protection for the dashboard API.
+7. Redeploy the Pages project after adding bindings and variables.
+8. Visit /admin/ after signing in through Cloudflare Access, then enter ADMIN_TOKEN.
 
 ## Email activation note
 
@@ -41,5 +43,5 @@ The main website enquiry form is connected to POST /api/enquiries. The form cont
 - Use a unique random ADMIN_TOKEN and rotate it if exposed.
 - The dashboard is not linked from public navigation and is marked noindex. Authentication is enforced on every admin API request; hiding the page is not treated as access control.
 - Rate limiting uses a hashed IP address and hourly bucket. Old rate-limit rows can be periodically pruned.
-- Configure Cloudflare Turnstile and set TURNSTILE_SECRET_KEY to enable challenge verification.
+- Do not set TURNSTILE_SECRET_KEY until a Turnstile widget and its client-side token submission have also been added to the public form. The backend is ready to verify it, but the current form does not yet render the widget.
 - Agree a retention period and privacy notice before collecting real customer enquiries at scale.
