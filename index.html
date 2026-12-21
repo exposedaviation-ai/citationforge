@@ -1149,14 +1149,14 @@
               <ul>
                 <li><strong>1. Choose a package or service:</strong> Audit ($149), Growth ($499), Partner ($750/mo), or Google Business Profile Setup &amp; Local Search Optimization.</li>
                 <li><strong>2. Share your URL &amp; goals:</strong> Outline your core offerings, physical or service-area footprint (if local), and target markets.</li>
-                <li><strong>3. Copy your structured brief:</strong> Because this static site has no backend configured yet, submitting generates a formatted brief ready to copy and send via your preferred channel.</li>
+                <li><strong>3. Copy your structured brief:</strong> Your enquiry is submitted securely to CiteAnvil. We store it in a protected lead database and send an email notification when delivery is configured.</li>
               </ul>
             </div>
 
             <div class="static-Notice" role="status">
               <div class="static-notice-badge">Static Preview Notice</div>
               <p>
-                Backend form submission is <strong>not configured</strong> on this static build. Submitting the form validates your details locally and generates a copyable enquiry summary—no information is transmitted to or stored on a server.
+                Your enquiry is securely submitted to CiteAnvil. We use the details you provide to respond to your request and manage the enquiry.
               </p>
             </div>
           </div>
@@ -1168,7 +1168,7 @@
                   <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/>
                   <path d="M12 8v5m0 3h.01" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
                 </svg>
-                <span>Demo Form Mode: Backend submission is not configured. Use this form to validate &amp; export your enquiry brief.</span>
+                <span>Secure Enquiry Form: Your details are validated and submitted securely for follow-up.</span>
               </div>
 
               <div class="form-row">
@@ -1216,9 +1216,14 @@
                 <span class="field-error" id="error-project-notes" aria-live="polite"></span>
               </div>
 
+              <div class="form-field" aria-hidden="true" style="position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden">
+                <label for="company-fax">Leave this field empty</label>
+                <input type="text" id="company-fax" name="companyFax" tabindex="-1" autocomplete="off">
+              </div>
+
               <div class="form-actions">
                 <button type="submit" class="btn btn-gold btn-lg btn-full">
-                  Generate Enquiry Summary
+                  Submit Secure Enquiry
                 </button>
               </div>
             </form>
@@ -1227,13 +1232,13 @@
             <div class="enquiry-output" id="enquiry-output" hidden aria-live="polite">
               <div class="output-header">
                 <div>
-                  <span class="output-badge">Not Sent to Server — Backend Unconfigured</span>
-                  <h3>Your Enquiry Brief is Ready</h3>
+                  <span class="output-badge">Submission Status</span>
+                  <h3>Your Enquiry Has Been Received</h3>
                 </div>
                 <button type="button" class="btn btn-outline-dark btn-sm" id="reset-form-btn">Edit Details</button>
               </div>
               <p class="output-note">
-                Because backend form processing is not configured on this static site, your enquiry was not submitted online. Copy your formatted summary below to send through your connected email or messaging channel once configured.
+                Your enquiry has been submitted securely. Keep the reference below for your records.
               </p>
               <pre class="brief-preview" id="brief-preview"></pre>
               <div class="output-actions">

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<title>CiteAnvil | Lead Management</title>
+<style>
+:root{color-scheme:light;--green:#102d25;--gold:#d5a64a;--paper:#f7f5ef;--ink:#202522}
+*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:15px/1.5 Inter,Arial,sans-serif}
+header{background:var(--green);color:white;padding:22px max(5vw,20px);display:flex;justify-content:space-between;align-items:center}
+header strong{font-size:20px;letter-spacing:.04em}main{max-width:1180px;margin:36px auto;padding:0 20px}
+.panel{background:white;border:1px solid #e4e0d6;border-radius:12px;padding:22px;margin-bottom:20px;box-shadow:0 8px 28px #102d2510}
+input,select,textarea,button{font:inherit}input,select,textarea{width:100%;padding:11px;border:1px solid #c9c8c0;border-radius:7px;margin:6px 0 14px;background:white}
+button{border:0;border-radius:7px;padding:11px 16px;background:var(--green);color:white;cursor:pointer}button.secondary{background:#e9e6dc;color:var(--ink)}button:disabled{opacity:.5}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.stats{font-size:25px;font-weight:700}.muted{color:#626962}.hidden{display:none!important}
+.lead{border-top:1px solid #e6e3dc;padding:18px 0}.lead h3{margin:0 0 4px}.lead p{margin:5px 0;overflow-wrap:anywhere}.lead-controls{display:grid;grid-template-columns:220px 1fr auto;gap:10px;align-items:start}.lead-controls select,.lead-controls textarea{margin:0}
+#message{margin:10px 0;color:#9a4b20}.top-actions{display:flex;gap:8px;align-items:center}
+@media(max-width:700px){.grid{grid-template-columns:1fr}.lead-controls{grid-template-columns:1fr}header{align-items:flex-start;gap:10px;flex-direction:column}}
+</style>
+</head>
+<body>
+<header><strong>CITEANVIL / LEAD MANAGEMENT</strong><div class="top-actions"><a href="/" style="color:white">View website</a><button id="logout" class="secondary hidden">Sign out</button></div></header>
+<main>
+<section class="panel" id="login-panel"><h1>Administrator access</h1><p class="muted">Enter the administrator access token configured in Cloudflare. This session ends when this browser tab is closed.</p><label for="token">Access token</label><input id="token" type="password" autocomplete="current-password"><button id="login">Sign in</button><p id="login-message" role="status"></p></section>
+<section id="dashboard" class="hidden">
+<div class="grid">
+<div class="panel"><div class="muted">Total leads</div><div class="stats" id="total">0</div></div>
+<div class="panel"><div class="muted">New enquiries</div><div class="stats" id="new">0</div></div>
+<div class="panel"><div class="muted">Won</div><div class="stats" id="won">0</div></div>
+</div>
+<div class="panel"><div style="display:flex;justify-content:space-between;gap:12px;align-items:center"><h1>Enquiries</h1><button id="refresh" class="secondary">Refresh</button></div><p id="message" role="status"></p><div id="leads"></div></div>
+</section>
+</main>
+<script src="./admin.js"></script>
+</body></html>
