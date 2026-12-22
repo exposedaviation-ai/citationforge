@@ -9,8 +9,9 @@ const RATE_LIMIT_PER_HOUR = 10;
 const INTEREST_BUDGETS = {
   "free mini-check": 0,
   "ai visibility audit (£595 founding)": 595,
-  "citation sprint (£1,500–£2,500)": 1500,
-  "visibility partner (£995–£1,995/mo)": 995,
+  "visibility snapshot (£295)": 295,
+  "citation sprint (from £1,250)": 1250,
+  "visibility partner (£795–£1,995/mo)": 795,
   "white-label audits for our agency": 1500,
   "something else": 0,
 };
