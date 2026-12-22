@@ -26,3 +26,15 @@ body{background:#0c0d0f;color:#f4f1ea}
 .site-footer{background:#0c0d0f;color:#b8b2a6;border-top:1px solid #2a2e35}
 a{color:#ffcf87}
 .nav-link{color:#b8b2a6}.nav-link:hover{color:#f4f1ea}
+
+/* Contrast fixes: headings and card text must stay readable on dark */
+:root{--auto-forest:#f4f1ea;--auto-gold:#e8a33d;--auto-line:#2a2e35;--auto-muted:#b8b2a6}
+h1,h2,h3,h4,h5,h6,strong{color:#f4f1ea}
+.web-section,.web-cta,.work-section,.work-cta{background:#0c0d0f;color:#f4f1ea}
+.web-services article,.web-next a{background:#14161a;border-color:#2a2e35;color:#f4f1ea}
+.web-services article>span{color:#ffcf87}
+.web-next a span,.work-card-link{color:#7fd08a}
+.work-meta{color:#ffcf87}
+.work-card ul{color:#b8b2a6}
+.workflow-result,.ticket-item{background:#1a1d22;color:#f4f1ea}
+.suggestion-chips button{background:#1a1d22;color:#f4f1ea;border-color:#2a2e35}
