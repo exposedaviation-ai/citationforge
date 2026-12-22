@@ -1,1324 +1,274 @@
-<!DOCTYPE html>
-<html lang="en">
+<!doctype html>
+<html lang="en-GB">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>CiteAnvil — AI Visibility & Intelligent Automation</title>
-  <meta name="description" content="CiteAnvil helps businesses improve AI search visibility and implement intelligent business automation systems.">
-  <meta name="theme-color" content="#102D25">
-
-  <!-- Open Graph -->
-  <meta property="og:title" content="CiteAnvil — AI Visibility &amp; Intelligent Automation">
-  <meta property="og:description" content="Be the Answer. Build Smarter. AI search visibility and intelligent business automation for ambitious businesses.">
-  <meta property="og:type" content="website">
-
-  <!-- Inline SVG Favicon -->
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23102D25'/%3E%3Cpath d='M22 18h-6v28h6M42 18h6v28h-6' stroke='%23D5A64A' stroke-width='4' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='32' cy='32' r='6' fill='%23F7F5EF'/%3E%3C/svg%3E">
-
-  <!-- Typography: Space Grotesk & Inter -->
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-
-  <link rel="stylesheet" href="./styles.css">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CiteAnvil — AI Visibility Audits &amp; Fixes | UK, US, Canada, Australia &amp; Europe</title>
+<meta name="description" content="CiteAnvil audits how AI answer engines name, cite and describe your business, then fixes the gaps. £295 Snapshot, £595 Audit, Citation Sprint and Visibility Partner for firms in the UK, US, Canada, Australia and Europe. Published prices, no lock-in.">
+<meta property="og:title" content="CiteAnvil — Be the Answer. Earn the Citation.">
+<meta property="og:description" content="When buyers ask AI who to hire, are you named, cited and described correctly — or is your competitor?">
+<meta property="og:type" content="website">
+<link rel="canonical" href="https://citeanvil.pages.dev/">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"ProfessionalService","name":"CiteAnvil","slogan":"Be the Answer. Earn the Citation.","description":"AI search visibility audits and implementation for high-ticket B2B and service businesses.","areaServed":["GB","US","CA","AU","DE","FR","NL","IE","ES","IT"],"makesOffer":[{"@type":"Offer","name":"Visibility Snapshot","price":"295","priceCurrency":"GBP"},{"@type":"Offer","name":"AI Visibility Audit","price":"595","priceCurrency":"GBP"},{"@type":"Offer","name":"Citation Sprint","price":"1250","priceCurrency":"GBP"},{"@type":"Offer","name":"Visibility Partner","price":"795","priceCurrency":"GBP"}]}
+</script>
+<style>
+:root{--bg:#0c0d0f;--panel:#14161a;--panel2:#1a1d22;--ink:#f4f1ea;--muted:#b8b2a6;--line:#2a2e35;--accent:#e8a33d;--accent2:#ffcf87;--good:#7fd08a;--radius:18px;--max:1160px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+a{color:inherit}.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:20;background:rgba(12,13,15,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:16px 0}
+.logo{font-weight:900;letter-spacing:.04em;text-decoration:none;font-size:1.25rem}.logo span{color:var(--accent)}
+.nav nav{display:flex;gap:22px;flex-wrap:wrap}.nav nav a{color:var(--muted);text-decoration:none;font-size:.95rem}.nav nav a:hover{color:var(--ink)}
+.btn{display:inline-block;background:var(--accent);color:#171106;font-weight:800;text-decoration:none;padding:13px 22px;border-radius:999px;border:1px solid var(--accent);cursor:pointer;font-size:1rem}
+.btn:hover{background:var(--accent2)}.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}.btn.ghost:hover{border-color:var(--accent);color:var(--accent2)}
+.hero{padding:92px 0 72px;background:radial-gradient(900px 480px at 85% -10%,rgba(232,163,61,.20),transparent 60%),radial-gradient(700px 420px at -10% 20%,rgba(127,208,138,.08),transparent 55%)}
+.eyebrow{color:var(--accent2);font-weight:800;letter-spacing:.14em;text-transform:uppercase;font-size:.8rem}
+h1{font-size:clamp(2.6rem,6.5vw,4.8rem);line-height:1.02;margin:.35em 0 .3em;letter-spacing:-.02em}
+h1 em{color:var(--accent);font-style:normal}
+.lede{font-size:clamp(1.08rem,2vw,1.32rem);color:var(--muted);max-width:46rem}
+.hero-cta{display:flex;gap:14px;flex-wrap:wrap;margin:30px 0 18px}
+.micro{color:var(--muted);font-size:.92rem}.micro strong{color:var(--ink)}
+section{padding:72px 0;border-top:1px solid var(--line)}
+h2{font-size:clamp(1.9rem,4vw,2.8rem);line-height:1.12;margin:.2em 0 .45em;letter-spacing:-.015em}
+h3{font-size:1.2rem;margin:.2em 0 .4em}.sub{color:var(--muted);max-width:48rem;font-size:1.05rem}
+.grid{display:grid;gap:18px}.grid.c3{grid-template-columns:repeat(3,1fr)}.grid.c2{grid-template-columns:repeat(2,1fr)}
+@media(max-width:860px){.grid.c3,.grid.c2{grid-template-columns:1fr}.nav nav{display:none}}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
+.card .tag{color:var(--accent2);font-weight:800;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase}
+.card p,.card li{color:var(--muted)}ul{padding-left:1.15rem}li{margin:.35em 0}
+.price{font-size:2.35rem;font-weight:900;letter-spacing:-.02em;margin:.25em 0}.price small{font-size:.95rem;color:var(--muted);font-weight:600}
+.card.featured{border-color:var(--accent);background:linear-gradient(180deg,rgba(232,163,61,.10),var(--panel) 55%)}
+.pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:5px 12px;color:var(--muted);font-size:.88rem;margin:0 6px 8px 0}
+.steps{counter-reset:step}.step{position:relative;padding-left:64px}.step:before{counter-increment:step;content:counter(step);position:absolute;left:0;top:2px;width:42px;height:42px;border-radius:50%;border:1px solid var(--accent);color:var(--accent2);display:grid;place-items:center;font-weight:900}
+form{display:grid;gap:14px}label{font-weight:700;font-size:.95rem}
+input,select,textarea{width:100%;margin-top:6px;background:var(--panel2);border:1px solid var(--line);border-radius:12px;color:var(--ink);padding:13px 14px;font:inherit}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--accent);outline-offset:1px}
+.note{border-left:3px solid var(--accent);padding:6px 0 6px 16px;color:var(--muted)}
+details{border:1px solid var(--line);border-radius:14px;padding:18px 20px;background:var(--panel);margin-bottom:12px}
+summary{cursor:pointer;font-weight:800}details p{color:var(--muted)}
+footer{border-top:1px solid var(--line);padding:44px 0 60px;color:var(--muted)}
+.kicker{font-size:.85rem;color:var(--muted);letter-spacing:.1em;text-transform:uppercase;font-weight:800}
+.check{color:var(--good);font-weight:900}
+</style>
 </head>
 <body>
-  <a class="skip-link" href="#main-content">Skip to main content</a>
-
-  <!-- Header & Navigation -->
-  <header class="site-header" id="top">
-    <div class="container header-inner">
-      <a href="#top" class="brand" aria-label="CiteAnvil Home">
-        <svg class="brand-mark" width="36" height="36" viewBox="0 0 64 64" fill="none" aria-hidden="true">
-          <rect width="64" height="64" rx="14" fill="#102D25"/>
-          <rect x="2" y="2" width="60" height="60" rx="12" stroke="#D5A64A" stroke-opacity="0.35" stroke-width="1.5"/>
-          <path d="M23 18H17V46H23" stroke="#D5A64A" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round"/>
-          <path d="M41 18H47V46H41" stroke="#D5A64A" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round"/>
-          <circle cx="32" cy="32" r="5.5" fill="#F7F5EF"/>
-          <circle cx="32" cy="32" r="10.5" stroke="#287A5B" stroke-width="2" stroke-dasharray="3 3"/>
-        </svg>
-        <span class="brand-text">
-          <span class="brand-name">CiteAnvil</span>
-          <span class="brand-sub">AI Visibility &amp; Automation</span>
-        </span>
-      </a>
-
-      <nav class="primary-nav" aria-label="Primary Navigation">
-        <ul class="nav-list">
-          <li><a href="#about" class="nav-link">About</a></li>
-          <li><a href="./ai-automation/" class="nav-link">AI Automation</a></li>
-          <li><a href="#services" class="nav-link">Services</a></li>
-          <li><a href="#gbp-service" class="nav-link">GBP &amp; Local</a></li>
-          <li><a href="#packages" class="nav-link">Packages</a></li>
-          <li><a href="#process" class="nav-link">Process</a></li>
-          <li><a href="#sample-work" class="nav-link">Sample Work</a></li>
-          <li><a href="#faq" class="nav-link">FAQ</a></li>
-        </ul>
-      </nav>
-
-      <div class="header-actions">
-        <a href="#contact" class="btn btn-gold btn-sm">Start an Enquiry</a>
-        <button
-          type="button"
-          class="nav-toggle"
-          id="nav-toggle"
-          aria-expanded="false"
-          aria-controls="mobile-drawer"
-          aria-label="Open navigation menu"
-        >
-          <span class="nav-toggle-line"></span>
-          <span class="nav-toggle-line"></span>
-          <span class="nav-toggle-line"></span>
-        </button>
-      </div>
-    </div>
-
-    <!-- Mobile Navigation Drawer -->
-    <div class="mobile-drawer" id="mobile-drawer" hidden>
-      <div class="container mobile-drawer-inner">
-        <ul class="mobile-nav-list">
-          <li><a href="#about" class="mobile-nav-link">About CiteAnvil</a></li>
-          <li><a href="./ai-automation/" class="mobile-nav-link">AI Automation &amp; Business Systems</a></li>
-          <li><a href="#services" class="mobile-nav-link">Our Services</a></li>
-          <li><a href="#gbp-service" class="mobile-nav-link">Google Business Profile &amp; Local SEO</a></li>
-          <li><a href="#packages" class="mobile-nav-link">Service Packages</a></li>
-          <li><a href="#why-us" class="mobile-nav-link">Why CiteAnvil</a></li>
-          <li><a href="#process" class="mobile-nav-link">Working Process</a></li>
-          <li><a href="#sample-work" class="mobile-nav-link">Sample Work</a></li>
-          <li><a href="#faq" class="mobile-nav-link">FAQ</a></li>
-        </ul>
-        <a href="#contact" class="btn btn-gold btn-full mobile-cta">Start an Enquiry</a>
-      </div>
-    </div>
-  </header>
-
-  <main id="main-content">
-    <!-- 1. Hero Section -->
-    <section class="hero" aria-labelledby="hero-heading">
-      <div class="hero-backdrop" aria-hidden="true"></div>
-      <div class="container hero-grid">
-        <div class="hero-content">
-          <div class="eyebrow">
-            <span class="eyebrow-dot" aria-hidden="true"></span>
-            International Search Visibility &amp; Optimisation Agency
-          </div>
-          <h1 id="hero-heading" class="hero-title">
-            Be the Answer.<br>
-            <span class="text-gold">Earn the Citation.</span>
-          </h1>
-          <p class="hero-lead">
-            We help ambitious businesses become more discoverable, operate more efficiently and grow through AI search visibility and intelligent business automation.
-          </p>
-          <div class="hero-actions">
-            <a href="#packages" class="btn btn-gold btn-lg">Explore AI Visibility</a>
-            <a href="./ai-automation/" class="btn btn-outline-light btn-lg">Explore AI Automation</a>
-          </div>
-          <div class="hero-pillars" aria-label="Core focus areas">
-            <div class="hero-pillar">
-              <span class="pillar-label">Scope</span>
-              <span class="pillar-value">AI Visibility &amp; Business Automation</span>
-            </div>
-            <div class="hero-pillar">
-              <span class="pillar-label">Reach</span>
-              <span class="pillar-value">International Remote Advisory</span>
-            </div>
-            <div class="hero-pillar">
-              <span class="pillar-label">Ethos</span>
-              <span class="pillar-value">Policy-Compliant, Zero Hype</span>
-            </div>
-          </div>
-        </div>
-
-        <!-- Interactive Architectural Blueprint Visual -->
-        <aside class="hero-visual" aria-label="Interactive Citation Readiness Framework">
-          <div class="blueprint-card">
-            <div class="blueprint-header">
-              <div>
-                <span class="blueprint-tag">Illustrative Methodology Model</span>
-                <h2 class="blueprint-title">Citation Readiness Stack</h2>
-              </div>
-              <span class="blueprint-badge">3 Layers</span>
-            </div>
-
-            <div class="blueprint-tabs" role="tablist" aria-label="Readiness Layers">
-              <button type="button" class="blueprint-tab is-active" role="tab" aria-selected="true" aria-controls="panel-entity" id="tab-entity" data-blueprint-tab="entity">
-                01. Entity Clarity
-              </button>
-              <button type="button" class="blueprint-tab" role="tab" aria-selected="false" aria-controls="panel-evidence" id="tab-evidence" data-blueprint-tab="evidence">
-                02. Answer Structure
-              </button>
-              <button type="button" class="blueprint-tab" role="tab" aria-selected="false" aria-controls="panel-access" id="tab-access" data-blueprint-tab="access">
-                03. Crawl Hygiene
-              </button>
-            </div>
-
-            <div class="blueprint-body">
-              <div class="blueprint-panel is-active" id="panel-entity" role="tabpanel" aria-labelledby="tab-entity">
-                <p class="blueprint-desc">
-                  Ambiguous positioning causes retrieval models to skip or misclassify your business. We clarify who you are, what you offer, and who you serve in machine-readable terms.
-                </p>
-                <ul class="blueprint-checks">
-                  <li>Unambiguous Organization, LocalBusiness &amp; Service JSON-LD</li>
-                  <li>Consistent category, location &amp; entity alignment across key pages</li>
-                  <li>Explicit authorship, expertise context, and brand provenance</li>
-                </ul>
-              </div>
-
-              <div class="blueprint-panel" id="panel-evidence" role="tabpanel" aria-labelledby="tab-evidence" hidden>
-                <p class="blueprint-desc">
-                  Generative engines retrieve passages that directly resolve buyer questions with verifiable specificity rather than vague marketing slogans.
-                </p>
-                <ul class="blueprint-checks">
-                  <li>Direct-answer lead paragraphs &amp; structured comparison matrices</li>
-                  <li>Scoped FAQ blocks mapped to real commercial evaluation queries</li>
-                  <li>Clear specification, pricing, and boundary disclosures</li>
-                </ul>
-              </div>
-
-              <div class="blueprint-panel" id="panel-access" role="tabpanel" aria-labelledby="tab-access" hidden>
-                <p class="blueprint-desc">
-                  Strong content cannot be referenced if crawlers encounter rendering traps, broken canonicals, or unstructured document formats.
-                </p>
-                <ul class="blueprint-checks">
-                  <li>Semantic HTML hierarchy &amp; clean internal link pathways</li>
-                  <li>Canonical, sitemap, and robots directive hygiene review</li>
-                  <li>Replacing trapped PDF-only specs with crawlable web pages</li>
-                </ul>
-              </div>
-            </div>
-
-            <div class="blueprint-footer">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                <circle cx="12" cy="12" r="9" stroke="#D5A64A" stroke-width="2"/>
-                <path d="M12 8v4m0 4h.01" stroke="#D5A64A" stroke-width="2" stroke-linecap="round"/>
-              </svg>
-              <span>Framework illustration only — AI outputs remain probabilistic and cannot be guaranteed.</span>
-            </div>
-          </div>
-        </aside>
-      </div>
-    </section>
-
-    <!-- 2. About CiteAnvil -->
-    <section class="section section-ivory" id="about" aria-labelledby="about-heading">
-      <div class="container">
-        <div class="about-grid">
-          <div class="about-intro reveal">
-            <p class="section-eyebrow">About CiteAnvil</p>
-            <h2 id="about-heading" class="section-title">
-              Built for the transition from keyword links to synthesized answers.
-            </h2>
-            <p class="lead-copy">
-              Buyers increasingly rely on traditional search engines, Google Business Profiles, and AI-powered answer experiences to shortlist providers, verify local credibility, and compare capabilities before clicking a website.
-            </p>
-            <p class="body-copy">
-              CiteAnvil is an international Search Visibility and Optimisation Agency focused on making your business intelligible, accurately represented, and discoverable across classic search, AI retrieval pipelines, and local search. Rather than offering generic digital marketing or hollow guarantees, we engineer the technical, structural, and local trust signals search systems rely on.
-            </p>
-          </div>
-
-          <div class="about-cards reveal">
-            <article class="principle-card">
-              <span class="principle-num">01</span>
-              <h3>Machine &amp; Human Legibility</h3>
-              <p>Every page should persuade a discerning executive while remaining crystal clear to search crawlers and retrieval models.</p>
-            </article>
-            <article class="principle-card">
-              <span class="principle-num">02</span>
-              <h3>Substance Over Speculation</h3>
-              <p>We ground every recommendation in observable technical standards, structured data specifications, and editorial clarity.</p>
-            </article>
-            <article class="principle-card">
-              <span class="principle-num">03</span>
-              <h3>Honest Expectations</h3>
-              <p>No ethical agency controls proprietary AI model weights. We strengthen your eligibility and presentation—never selling hollow guarantees.</p>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-
-    <!-- CiteAnvil's two service divisions -->
-    <section class="section section-ivory division-section" id="divisions" aria-labelledby="divisions-heading">
-      <div class="container">
-        <div class="section-header reveal">
-          <p class="section-eyebrow">What We Do</p>
-          <h2 id="divisions-heading" class="section-title">Two disciplines. One smarter business.</h2>
-          <p class="section-subtitle">CiteAnvil brings together discoverability and operational intelligence: helping the right customers find you, then helping your business respond and work more effectively.</p>
-        </div>
-        <div class="division-grid">
-          <article class="division-card division-card-visibility reveal">
-            <span class="division-index">01 / DISCOVERABILITY</span>
-            <h3>AI Search Visibility</h3>
-            <p>Strengthen how search engines and AI-powered answer experiences understand, evaluate and reference your business.</p>
-            <ul>
-              <li>AI visibility audits and monitoring</li>
-              <li>AEO, GEO and technical optimisation</li>
-              <li>Entity authority and local search</li>
-            </ul>
-            <a class="btn btn-dark" href="#services">Explore Visibility Services</a>
-          </article>
-          <article class="division-card division-card-automation reveal">
-            <span class="division-index">02 / OPERATIONAL INTELLIGENCE</span>
-            <h3>AI Automation &amp; Business Systems</h3>
-            <p>Connect your tools, streamline repetitive work and deploy practical AI-assisted systems around the way your business operates.</p>
-            <ul>
-              <li>AI agents and customer assistants</li>
-              <li>Lead, CRM and sales automation</li>
-              <li>Business workflows and integrations</li>
-            </ul>
-            <a class="btn btn-gold" href="./ai-automation/">Explore AI Automation</a>
-          </article>
-        </div>
-        <p class="division-note">The two divisions can be engaged independently or combined into a broader improvement programme.</p>
-      </div>
-    </section>
-
-    <!-- 3. AI Search Visibility Services -->
-    <section class="section section-stone" id="services" aria-labelledby="services-heading">
-      <div class="container">
-        <div class="section-header reveal">
-          <p class="section-eyebrow">Our Services</p>
-          <h2 id="services-heading" class="section-title">AI search visibility services</h2>
-          <p class="section-subtitle">
-            Our dedicated visibility division helps search engines, AI systems and local customers accurately find, understand and evaluate your business.
-          </p>
-        </div>
-
-        <div class="services-grid services-grid-8">
-          <article class="service-card reveal">
-            <div class="service-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                <circle cx="11" cy="11" r="7" stroke="currentColor" stroke-width="1.8"/>
-                <path d="M20 20l-3.5-3.5M11 8v6M8 11h6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-              </svg>
-            </div>
-            <h3>AI Search Visibility Audits</h3>
-            <p>Manual, evidence-led diagnostics examining how traditional search engines, Google Business Profiles, and AI answer experiences interpret your brand and offerings.</p>
-          </article>
-
-          <article class="service-card reveal">
-            <div class="service-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                <rect x="4" y="4" width="16" height="16" rx="2.5" stroke="currentColor" stroke-width="1.8"/>
-                <path d="M8 9h8M8 13h8M8 17h5" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-              </svg>
-            </div>
-            <h3>Answer Engine Optimization (AEO)</h3>
-            <p>Direct question-and-answer structuring, concise summary passages, and scannable buyer FAQ blocks designed for direct extraction by answer engines.</p>
-          </article>
-
-          <article class="service-card reveal">
-            <div class="service-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                <circle cx="12" cy="12" r="8.5" stroke="currentColor" stroke-width="1.8"/>
-                <path d="M3.5 12h17M12 3.5c2.5 2.7 3.8 5.5 3.8 8.5s-1.3 5.8-3.8 8.5c-2.5-2.7-3.8-5.5-3.8-8.5s1.3-5.8 3.8-8.5z" stroke="currentColor" stroke-width="1.6"/>
-              </svg>
-            </div>
-            <h3>Generative Engine Optimization (GEO)</h3>
-            <p>Factual citability, unambiguous brand-topic phrasing, objective comparison guides, and verifiable provenance across core commercial and educational pages.</p>
-          </article>
-
-          <article class="service-card reveal">
-            <div class="service-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-                <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z" stroke="currentColor" stroke-width="1.8"/>
-              </svg>
-            </div>
-            <h3>Website SEO &amp; Content Optimization</h3>
-            <p>Search-intent alignment, clear value propositions, descriptive metadata, internal linking, and authoritative copy built for both decision-makers and crawlers.</p>
-          </article>
-
-          <article class="service-card reveal">
-            <div class="service-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                <path d="M8 7L3 12l5 5M16 7l5 5-5 5M13.5 5l-3 14" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-              </svg>
-            </div>
-            <h3>Technical SEO &amp; Structured Data</h3>
-            <p>Crawlability, canonical hygiene, semantic HTML, and validated JSON-LD schemas (Organization, LocalBusiness, Service, Product, FAQPage, Article).</p>
-          </article>
-
-          <article class="service-card service-card-highlight reveal">
-            <div class="service-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                <path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 1 1 13 0c0 5.4-6.5 11-6.5 11z" stroke="currentColor" stroke-width="1.8"/>
-                <circle cx="12" cy="10" r="2.5" stroke="currentColor" stroke-width="1.8"/>
-              </svg>
-            </div>
-            <h3>Google Business Profile Setup &amp; Optimization</h3>
-            <p>Policy-compliant eligibility checks, setup or claiming assistance, category and attribute tuning, and compliant review workflows for eligible businesses.</p>
-            <a href="#gbp-service" class="btn-link service-card-link">Explore GBP Service <span aria-hidden="true">&rarr;</span></a>
-          </article>
-
-          <article class="service-card reveal">
-            <div class="service-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                <path d="M3 10l9-7 9 7v10a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1V10z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
-              </svg>
-            </div>
-            <h3>Local Search Optimization</h3>
-            <p>Connecting your website, NAP consistency, local landing pages, LocalBusiness schema, and directory signals to strengthen regional discoverability.</p>
-            <a href="#gbp-service" class="btn-link service-card-link">See Local Integration <span aria-hidden="true">&rarr;</span></a>
-          </article>
-
-          <article class="service-card reveal">
-            <div class="service-icon" aria-hidden="true">
-              <svg width="24" height="24" viewBox="0 0 24 24" fill="none">
-                <path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-                <circle cx="12" cy="12" r="3.5" stroke="currentColor" stroke-width="1.8"/>
-              </svg>
-            </div>
-            <h3>AI Search Visibility Monitoring</h3>
-            <p>Ongoing prompt-set observations, technical health checks, local signal reviews, and iterative structural updates as retrieval systems evolve.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 3B. Dedicated Google Business Profile Setup & Local Search Optimization Section -->
-    <section class="section section-ivory gbp-section" id="gbp-service" aria-labelledby="gbp-heading">
-      <div class="container">
-        <div class="gbp-header-grid reveal">
-          <div class="gbp-header-copy">
-            <p class="section-eyebrow">Specialized Local Service</p>
-            <h2 id="gbp-heading" class="section-title">
-              Google Business Profile Setup &amp; Local Search Optimization
-            </h2>
-            <p class="lead-copy">
-              Get your business accurately represented, professionally optimized and easier to discover in local search.
-            </p>
-            <p class="body-copy">
-              We help eligible businesses set up or claim their Google Business Profile, complete and optimise business information, select appropriate primary and secondary categories, refine descriptions, services, operating hours, and visual presentation, strengthen local website relevance, develop compliant review request and response processes, and maintain ongoing profile accuracy—while recognizing that eligibility must be checked first and that Google Business Profile optimisation is separate from guaranteed Google rankings.
-            </p>
-          </div>
-
-          <aside class="gbp-policy-card" aria-label="Google Policy and Ownership Standards">
-            <div class="gbp-policy-badge">Google Policy &amp; Ownership First</div>
-            <h3>Strict Eligibility &amp; Compliance Guardrails</h3>
-            <p>
-              We follow Google's official Business Profile eligibility and representation guidelines. Businesses generally need in-person customer contact during stated business hours; online-only businesses are not eligible.
-            </p>
-            <ul class="gbp-policy-list">
-              <li>Eligibility checked first—no profiles created for ineligible online-only businesses</li>
-              <li>No virtual offices, P.O. boxes, or keyword-stuffed business names</li>
-              <li>Client retains full ownership—we never request or store Google passwords or verification codes</li>
-              <li>No fake reviews, review incentives, or rating manipulation</li>
-              <li>Optimisation is separate from guaranteed Google rankings, verification approval, leads, or reviews</li>
-            </ul>
-            <div class="gbp-policy-actions">
-              <a href="#contact" class="btn btn-gold btn-sm select-package-btn" data-package="Google Business Profile Setup & Local Search Optimization">
-                Enquire About GBP &amp; Local SEO
-              </a>
-              <a href="#packages" class="btn btn-outline-light btn-sm">
-                Compare Packages
-              </a>
-            </div>
-          </aside>
-        </div>
-
-        <div class="gbp-components-grid">
-          <!-- Component A -->
-          <article class="gbp-card reveal">
-            <div class="gbp-card-head">
-              <span class="gbp-letter">A</span>
-              <h3>Eligibility Assessment</h3>
-            </div>
-            <ul class="gbp-list">
-              <li>Check whether the business meets Google's current Business Profile eligibility requirements.</li>
-              <li>Establish whether the business is a storefront, hybrid business or service-area business.</li>
-              <li>Identify ineligible online-only businesses before offering profile creation.</li>
-              <li>Explain ownership and verification requirements.</li>
-            </ul>
-          </article>
-
-          <!-- Component B -->
-          <article class="gbp-card reveal">
-            <div class="gbp-card-head">
-              <span class="gbp-letter">B</span>
-              <h3>Profile Creation and Claiming</h3>
-            </div>
-            <ul class="gbp-list">
-              <li>Assist with creating or claiming eligible business profiles.</li>
-              <li>Help clients understand Google's verification process.</li>
-              <li>Assist with correcting incomplete or inaccurate profiles.</li>
-              <li>Never claim that CiteAnvil can guarantee verification or reinstatement.</li>
-            </ul>
-          </article>
-
-          <!-- Component C -->
-          <article class="gbp-card reveal">
-            <div class="gbp-card-head">
-              <span class="gbp-letter">C</span>
-              <h3>Profile Optimization</h3>
-            </div>
-            <ul class="gbp-list">
-              <li>Business name accuracy and policy compliance.</li>
-              <li>Primary and secondary categories.</li>
-              <li>Business description and business services.</li>
-              <li>Business hours, special hours, phone number, and website URL.</li>
-              <li>Relevant attributes, appropriate photos and visual assets, and accurate service areas where applicable.</li>
-            </ul>
-          </article>
-
-          <!-- Component D -->
-          <article class="gbp-card reveal">
-            <div class="gbp-card-head">
-              <span class="gbp-letter">D</span>
-              <h3>Reviews and Reputation</h3>
-            </div>
-            <ul class="gbp-list">
-              <li>Develop compliant review-request strategies.</li>
-              <li>Create review response guidelines and help businesses respond professionally to genuine customer feedback.</li>
-              <li>Never offer incentives for reviews or create fake reviews.</li>
-              <li>Never manipulate ratings or selectively suppress negative feedback.</li>
-            </ul>
-          </article>
-
-          <!-- Component E -->
-          <article class="gbp-card reveal">
-            <div class="gbp-card-head">
-              <span class="gbp-letter">E</span>
-              <h3>Local SEO Integration</h3>
-            </div>
-            <ul class="gbp-list">
-              <li>Business name, address and phone consistency (NAP) and website contact information.</li>
-              <li>Relevant local landing pages and internal linking between location and service pages.</li>
-              <li><code>LocalBusiness</code> and other appropriate structured data.</li>
-              <li>Consistent and accurate business information across relevant online directories.</li>
-            </ul>
-          </article>
-
-          <!-- Component F -->
-          <article class="gbp-card reveal">
-            <div class="gbp-card-head">
-              <span class="gbp-letter">F</span>
-              <h3>Ongoing Optimization</h3>
-            </div>
-            <ul class="gbp-list">
-              <li>Periodic profile reviews and profile information maintenance.</li>
-              <li>Review response monitoring workflows.</li>
-              <li>Available Google Business Profile performance reporting.</li>
-              <li>Local visibility improvement recommendations.</li>
-            </ul>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4. Service Packages -->
-    <section class="section section-stone" id="packages" aria-labelledby="packages-heading">
-      <div class="container">
-        <div class="section-header reveal">
-          <p class="section-eyebrow">Service Packages</p>
-          <h2 id="packages-heading" class="section-title">Transparent scopes built for every stage</h2>
-          <p class="section-subtitle">
-            Start with a comprehensive diagnostic, commission a scoped website and local optimization sprint, or partner with us on an ongoing monthly cadence.
-          </p>
-        </div>
-
-        <div class="packages-grid">
-          <!-- Package 1: Audit -->
-          <article class="package-card reveal">
-            <div class="package-top">
-              <span class="package-tag">One-Time Diagnostic</span>
-              <h3 class="package-name">AI Visibility Audit</h3>
-              <div class="package-price">
-                <span class="price-amount">$149</span>
-                <span class="price-term">one-time</span>
-              </div>
-              <p class="package-summary">
-                A clear, prioritized baseline covering your website, AI readiness, and Google Business Profile eligibility before you commit to implementation.
-              </p>
-            </div>
-            <ul class="package-features">
-              <li>Website visibility assessment</li>
-              <li>Technical SEO review</li>
-              <li>AEO and GEO assessment</li>
-              <li>Structured data review</li>
-              <li>Brand authority and trust assessment</li>
-              <li>AI search discoverability assessment</li>
-              <li>Google Business Profile eligibility assessment</li>
-              <li>Basic GBP audit for eligible businesses</li>
-              <li>Prioritized recommendations</li>
-            </ul>
-            <p class="package-scope-note">
-              <strong>Scope &amp; Limits:</strong> Diagnostic report and prioritized action plan only. Hands-on website edits or GBP implementation are scoped separately under Growth or Partner.
-            </p>
-            <div class="package-action">
-              <a href="#contact" class="btn btn-outline-dark btn-full select-package-btn" data-package="AI Visibility Audit ($149)">
-                Enquire About Audit
-              </a>
-            </div>
-          </article>
-
-          <!-- Package 2: Growth (Highlighted) -->
-          <article class="package-card package-card-featured reveal">
-            <div class="package-top">
-              <span class="package-tag package-tag-gold">One-Time Project</span>
-              <h3 class="package-name">AI Visibility Growth</h3>
-              <div class="package-price">
-                <span class="price-amount">$499</span>
-                <span class="price-term">one-time project</span>
-              </div>
-              <p class="package-summary">
-                Agreed hands-on website, AEO/GEO, structured data, and eligible Google Business Profile optimization to strengthen search and local visibility.
-              </p>
-            </div>
-            <ul class="package-features">
-              <li>Website optimization recommendations and agreed implementation</li>
-              <li>AEO and GEO content improvements</li>
-              <li>Technical and structured data improvements (including <code>LocalBusiness</code> where eligible)</li>
-              <li>Google Business Profile setup assistance or optimization for eligible businesses</li>
-              <li>Local search improvements (NAP &amp; location-service linking)</li>
-              <li>Final implementation report</li>
-            </ul>
-            <p class="package-scope-note package-scope-note-dark">
-              <strong>Scope &amp; Limits:</strong> Scoped to up to 5 priority website pages and 1 eligible primary Google Business Profile. Excludes unlimited revisions, multi-location rollouts, and Google verification or reinstatement guarantees.
-            </p>
-            <div class="package-action">
-              <a href="#contact" class="btn btn-gold btn-full select-package-btn" data-package="AI Visibility Growth ($499)">
-                Enquire About Growth
-              </a>
-            </div>
-          </article>
-
-          <!-- Package 3: Partner -->
-          <article class="package-card reveal">
-            <div class="package-top">
-              <span class="package-tag">Monthly Retainer</span>
-              <h3 class="package-name">AI Visibility Partner</h3>
-              <div class="package-price">
-                <span class="price-amount">$750</span>
-                <span class="price-term">/ month</span>
-              </div>
-              <p class="package-summary">
-                Continuous website visibility, AEO/GEO strategy, local search monitoring, and eligible Google Business Profile maintenance on a structured monthly cadence.
-              </p>
-            </div>
-            <ul class="package-features">
-              <li>Ongoing website visibility optimization</li>
-              <li>AEO and GEO content strategy</li>
-              <li>Google Business Profile maintenance for eligible clients</li>
-              <li>Review management guidance &amp; compliant response workflows</li>
-              <li>Local search monitoring</li>
-              <li>Monthly reporting</li>
-              <li>Continuous improvement recommendations</li>
-            </ul>
-            <p class="package-scope-note">
-              <strong>Monthly Deliverables &amp; Limits:</strong> Includes up to 4 website/content optimization updates and up to 2 GBP maintenance reviews per month for 1 primary location (or agreed scope), plus one monthly summary report.
-            </p>
-            <div class="package-action">
-              <a href="#contact" class="btn btn-outline-dark btn-full select-package-btn" data-package="AI Visibility Partner ($750/month)">
-                Enquire About Partner
-              </a>
-            </div>
-          </article>
-        </div>
-
-        <aside class="ethical-notice reveal" aria-label="Scope and Expectations Notice">
-          <div class="ethical-notice-icon" aria-hidden="true">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
-              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
-              <path d="M9 12l2 2 4-4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </div>
-          <p>
-            <strong>Clear Expectations Policy:</strong> All packages focus on sound technical, structural, editorial, and local-profile practices designed to strengthen eligibility and clarity. Because search algorithms, Google verification decisions, and generative AI models are external systems outside any agency's control, CiteAnvil never promises Google rankings, AI citations, leads, profile verification, traffic, or revenue.
-          </p>
-        </aside>
-      </div>
-    </section>
-
-    <!-- 5. Why Choose CiteAnvil -->
-    <section class="section section-forest" id="why-us" aria-labelledby="why-heading">
-      <div class="container">
-        <div class="why-grid">
-          <div class="why-intro reveal">
-            <p class="section-eyebrow eyebrow-gold">Why CiteAnvil</p>
-            <h2 id="why-heading" class="section-title text-ivory">
-              A disciplined consultancy built for technical precision and commercial clarity.
-            </h2>
-            <p class="why-copy">
-              Much of the emerging "AI SEO" market relies on recycled checklists and unverified claims. CiteAnvil approaches AI visibility as an information-architecture and trust-engineering challenge.
-            </p>
-            <a href="#contact" class="btn btn-gold">Discuss Your Website</a>
-          </div>
-
-          <div class="why-list">
-            <article class="why-item reveal">
-              <div class="why-marker" aria-hidden="true">01</div>
-              <div>
-                <h3>Tri-Channel Search Foundations</h3>
-                <p>We align classic search fundamentals, AI answer readiness, and local search signals—including eligible Google Business Profiles—into one coherent brand footprint.</p>
-              </div>
-            </article>
-
-            <article class="why-item reveal">
-              <div class="why-marker" aria-hidden="true">02</div>
-              <div>
-                <h3>Policy-Compliant &amp; Evidence-Led</h3>
-                <p>We strictly follow Google Business Profile eligibility rules, never fabricate case studies or reviews, and never promise guaranteed AI placements, verification, or Maps rankings.</p>
-              </div>
-            </article>
-
-            <article class="why-item reveal">
-              <div class="why-marker" aria-hidden="true">03</div>
-              <div>
-                <h3>Built for International Businesses</h3>
-                <p>From remote SaaS teams to cross-border consultancies, our documentation and page structures are tailored for global English-language buyers.</p>
-              </div>
-            </article>
-
-            <article class="why-item reveal">
-              <div class="why-marker" aria-hidden="true">04</div>
-              <div>
-                <h3>Clear, Modular Engagement Tiers</h3>
-                <p>Begin with a $149 diagnostic without lock-in contracts, and scale into implementation or ongoing advisory only when the roadmap makes sense for you.</p>
-              </div>
-            </article>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 6. Our Working Process -->
-    <section class="section section-ivory" id="process" aria-labelledby="process-heading">
-      <div class="container">
-        <div class="section-header reveal">
-          <p class="section-eyebrow">Working Process</p>
-          <h2 id="process-heading" class="section-title">How every engagement moves from audit to clarity</h2>
-          <p class="section-subtitle">
-            A structured four-stage methodology built for busy founders, marketing leads, and technical teams.
-          </p>
-        </div>
-
-        <ol class="process-grid">
-          <li class="process-step reveal">
-            <div class="step-header">
-              <span class="step-num">Step 01</span>
-              <span class="step-line" aria-hidden="true"></span>
-            </div>
-            <h3>Discover &amp; Assess Eligibility</h3>
-            <p>We review your business model, target markets, and buyer questions—and run a Google Business Profile eligibility check (verifying in-person customer contact during stated hours) before recommending any profile creation.</p>
-          </li>
-
-          <li class="process-step reveal">
-            <div class="step-header">
-              <span class="step-num">Step 02</span>
-              <span class="step-line" aria-hidden="true"></span>
-            </div>
-            <h3>Diagnose Website &amp; Local Gaps</h3>
-            <p>We inspect crawl accessibility, structured data coverage, answer-engine clarity, and—for eligible businesses—existing profile accuracy, categories, NAP consistency, and review workflows.</p>
-          </li>
-
-          <li class="process-step reveal">
-            <div class="step-header">
-              <span class="step-num">Step 03</span>
-              <span class="step-line" aria-hidden="true"></span>
-            </div>
-            <h3>Architect &amp; Optimize Profiles</h3>
-            <p>We implement agreed website SEO, AEO/GEO structure, and JSON-LD schemas while guiding eligible profile setup or optimization (categories, services, hours, descriptions, and photos) under client-owned access.</p>
-          </li>
-
-          <li class="process-step reveal">
-            <div class="step-header">
-              <span class="step-num">Step 04</span>
-              <span class="step-line" aria-hidden="true"></span>
-            </div>
-            <h3>Verify, Maintain &amp; Iterate</h3>
-            <p>We validate technical deployments, document profile maintenance and compliant review-response processes, and refine local and AI visibility signals over time without promising guaranteed rankings.</p>
-          </li>
-        </ol>
-      </div>
-    </section>
-
-    <!-- 7. Portfolio / Sample Projects -->
-    <section class="section section-stone" id="sample-work" aria-labelledby="portfolio-heading">
-      <div class="container">
-        <div class="section-header reveal">
-          <p class="section-eyebrow">Sample Work &amp; Concept Demonstrations</p>
-          <h2 id="portfolio-heading" class="section-title">How our architecture looks in practice</h2>
-          <p class="section-subtitle">
-            To uphold strict transparency, the projects below are <strong>sample demonstration concepts</strong> created by CiteAnvil to illustrate our structural approach—not client engagements or claimed client results.
-          </p>
-        </div>
-
-        <div class="sample-banner reveal" role="note">
-          <span class="sample-badge-pill">Sample Work Disclosure</span>
-          <p>All three projects below use fictional brand scenarios to demonstrate information architecture, schema design, and answer-ready content patterns.</p>
-        </div>
-
-        <!-- Interactive Filter Controls -->
-        <div class="filter-bar reveal" role="group" aria-label="Filter sample projects by industry">
-          <button type="button" class="filter-btn is-active" data-filter="all">All Samples</button>
-          <button type="button" class="filter-btn" data-filter="saas">B2B SaaS</button>
-          <button type="button" class="filter-btn" data-filter="advisory">Professional Services</button>
-          <button type="button" class="filter-btn" data-filter="hardware">Technical Commerce</button>
-        </div>
-
-        <div class="portfolio-grid" id="portfolio-grid">
-          <!-- Sample 1 -->
-          <article class="project-card reveal" data-category="saas">
-            <div class="project-visual project-visual-1" aria-hidden="true">
-              <svg viewBox="0 0 360 180" fill="none" class="project-svg">
-                <rect width="360" height="180" fill="#102D25"/>
-                <path d="M0 45H360M0 90H360M0 135H360M90 0V180M180 0V180M270 0V180" stroke="#287A5B" stroke-opacity="0.22"/>
-                <rect x="34" y="34" width="136" height="112" rx="8" fill="#173D32" stroke="#D5A64A" stroke-opacity="0.45"/>
-                <rect x="50" y="54" width="74" height="8" rx="4" fill="#D5A64A"/>
-                <rect x="50" y="74" width="102" height="6" rx="3" fill="#F7F5EF" fill-opacity="0.65"/>
-                <rect x="50" y="88" width="90" height="6" rx="3" fill="#F7F5EF" fill-opacity="0.45"/>
-                <rect x="50" y="102" width="96" height="6" rx="3" fill="#F7F5EF" fill-opacity="0.45"/>
-                <rect x="194" y="50" width="132" height="32" rx="6" fill="#287A5B" fill-opacity="0.35" stroke="#287A5B"/>
-                <rect x="194" y="96" width="132" height="32" rx="6" fill="#202522" stroke="#F7F5EF" stroke-opacity="0.2"/>
-                <circle cx="212" cy="66" r="5" fill="#D5A64A"/>
-                <circle cx="212" cy="112" r="5" fill="#287A5B"/>
-              </svg>
-            </div>
-            <div class="project-body">
-              <div class="project-meta">
-                <span class="sample-label">Sample Work</span>
-                <span class="project-category">B2B FinTech SaaS</span>
-              </div>
-              <h3>Meridian Ledger — Compliance &amp; Comparison Architecture</h3>
-              <p>
-                A demonstration rebuild of a multi-region treasury software product page, transforming vague feature bullets into structured capability tables, <code>SoftwareApplication</code> schema, and clear security documentation pathways.
-              </p>
-              <ul class="project-tags">
-                <li>SoftwareApplication JSON-LD</li>
-                <li>Comparison Matrix</li>
-                <li>FAQ Alignment</li>
-              </ul>
-              <button type="button" class="btn-link inspect-sample-btn" data-sample="meridian">
-                Inspect Architecture Brief <span aria-hidden="true">&rarr;</span>
-              </button>
-            </div>
-          </article>
-
-          <!-- Sample 2 -->
-          <article class="project-card reveal" data-category="advisory">
-            <div class="project-visual project-visual-2" aria-hidden="true">
-              <svg viewBox="0 0 360 180" fill="none" class="project-svg">
-                <rect width="360" height="180" fill="#15372D"/>
-                <circle cx="180" cy="90" r="64" stroke="#D5A64A" stroke-opacity="0.35" stroke-dasharray="4 4"/>
-                <circle cx="180" cy="90" r="38" stroke="#287A5B" stroke-width="1.5"/>
-                <circle cx="180" cy="90" r="12" fill="#D5A64A"/>
-                <rect x="34" y="34" width="84" height="34" rx="6" fill="#102D25" stroke="#F7F5EF" stroke-opacity="0.25"/>
-                <rect x="242" y="34" width="84" height="34" rx="6" fill="#102D25" stroke="#F7F5EF" stroke-opacity="0.25"/>
-                <rect x="34" y="112" width="84" height="34" rx="6" fill="#102D25" stroke="#F7F5EF" stroke-opacity="0.25"/>
-                <rect x="242" y="112" width="84" height="34" rx="6" fill="#102D25" stroke="#F7F5EF" stroke-opacity="0.25"/>
-                <path d="M118 51L168 84M242 51L192 84M118 129L168 96M242 129L192 96" stroke="#D5A64A" stroke-opacity="0.5"/>
-              </svg>
-            </div>
-            <div class="project-body">
-              <div class="project-meta">
-                <span class="sample-label">Sample Work</span>
-                <span class="project-category">Cross-Border Advisory</span>
-              </div>
-              <h3>Vespera Advisory — Entity &amp; Practice Disambiguation</h3>
-              <p>
-                A concept study for an international corporate consultancy resolving overlapping service pages through explicit jurisdiction scopes, specialist profiles, and <code>ProfessionalService</code> entity graphs.
-              </p>
-              <ul class="project-tags">
-                <li>Entity Graph Mapping</li>
-                <li>Jurisdiction Clarity</li>
-                <li>Author Provenance</li>
-              </ul>
-              <button type="button" class="btn-link inspect-sample-btn" data-sample="vespera">
-                Inspect Architecture Brief <span aria-hidden="true">&rarr;</span>
-              </button>
-            </div>
-          </article>
-
-          <!-- Sample 3 -->
-          <article class="project-card reveal" data-category="hardware">
-            <div class="project-visual project-visual-3" aria-hidden="true">
-              <svg viewBox="0 0 360 180" fill="none" class="project-svg">
-                <rect width="360" height="180" fill="#202522"/>
-                <rect x="32" y="28" width="296" height="124" rx="8" fill="#102D25" stroke="#287A5B" stroke-opacity="0.5"/>
-                <rect x="48" y="46" width="110" height="12" rx="4" fill="#D5A64A"/>
-                <rect x="48" y="72" width="264" height="1" fill="#F7F5EF" fill-opacity="0.16"/>
-                <rect x="48" y="86" width="80" height="8" rx="3" fill="#F7F5EF" fill-opacity="0.7"/>
-                <rect x="148" y="86" width="144" height="8" rx="3" fill="#287A5B"/>
-                <rect x="48" y="106" width="80" height="8" rx="3" fill="#F7F5EF" fill-opacity="0.5"/>
-                <rect x="148" y="106" width="110" height="8" rx="3" fill="#F7F5EF" fill-opacity="0.35"/>
-                <rect x="48" y="126" width="80" height="8" rx="3" fill="#F7F5EF" fill-opacity="0.5"/>
-                <rect x="148" y="126" width="130" height="8" rx="3" fill="#D5A64A" fill-opacity="0.7"/>
-              </svg>
-            </div>
-            <div class="project-body">
-              <div class="project-meta">
-                <span class="sample-label">Sample Work</span>
-                <span class="project-category">Technical Hardware</span>
-              </div>
-              <h3>Kestrel Acoustic — Spec-to-Schema Documentation</h3>
-              <p>
-                A demonstration refactoring of locked engineering PDF datasheets into crawlable HTML specification matrices paired with <code>Product</code> and <code>TechArticle</code> structured markup.
-              </p>
-              <ul class="project-tags">
-                <li>Product JSON-LD</li>
-                <li>HTML Spec Tables</li>
-                <li>Crawl Accessibility</li>
-              </ul>
-              <button type="button" class="btn-link inspect-sample-btn" data-sample="kestrel">
-                Inspect Architecture Brief <span aria-hidden="true">&rarr;</span>
-              </button>
-            </div>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 8. Frequently Asked Questions -->
-    <section class="section section-ivory" id="faq" aria-labelledby="faq-heading">
-      <div class="container faq-layout">
-        <div class="faq-intro reveal">
-          <p class="section-eyebrow">Frequently Asked Questions</p>
-          <h2 id="faq-heading" class="section-title">Straightforward answers before we begin</h2>
-          <p class="body-copy">
-            Clear expectations make for better partnerships. Explore answers on AI search visibility, deliverables, and Google Business Profile eligibility.
-          </p>
-          <div class="faq-filter-bar" role="group" aria-label="Filter FAQ category">
-            <button type="button" class="filter-btn is-active" data-faq-filter="all">All Questions (16)</button>
-            <button type="button" class="filter-btn" data-faq-filter="ai">AI &amp; Search Visibility (6)</button>
-            <button type="button" class="filter-btn" data-faq-filter="gbp">Google Business Profile (10)</button>
-          </div>
-          <a href="#contact" class="btn btn-outline-dark">Ask a Specific Question</a>
-        </div>
-
-        <div class="faq-list reveal" id="faq-accordion">
-          <div class="faq-group-heading" data-faq-group="ai">AI &amp; Search Visibility</div>
-
-          <div class="faq-item" data-faq-cat="ai">
-            <h3>
-              <button type="button" class="faq-trigger" aria-expanded="true" aria-controls="faq-panel-1" id="faq-btn-1">
-                <span>What is AI Search Visibility, and how does it relate to SEO?</span>
-                <span class="faq-icon" aria-hidden="true"></span>
-              </button>
-            </h3>
-            <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1">
-              <p>
-                AI Search Visibility focuses on ensuring your brand, offerings, and supporting evidence are clearly structured so both classic search crawlers and AI-powered answer engines can retrieve, interpret, and accurately reference your business. It builds directly on sound technical SEO rather than replacing it.
-              </p>
-            </div>
-          </div>
-
-          <div class="faq-item" data-faq-cat="ai">
-            <h3>
-              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-2" id="faq-btn-2">
-                <span>Do you guarantee citations in ChatGPT, Perplexity, or Google AI Overviews?</span>
-                <span class="faq-icon" aria-hidden="true"></span>
-              </button>
-            </h3>
-            <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2" hidden>
-              <p>
-                No. Any agency promising guaranteed AI citations, rankings, or traffic is overstating what it can control. Generative models are probabilistic and continuously updated by third-party providers. Our role is to remove technical and structural barriers and present clear, verifiable information that strengthens your eligibility.
-              </p>
-            </div>
-          </div>
-
-          <div class="faq-item" data-faq-cat="ai">
-            <h3>
-              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-3" id="faq-btn-3">
-                <span>Which package is the right starting point for most businesses?</span>
-                <span class="faq-icon" aria-hidden="true"></span>
-              </button>
-            </h3>
-            <div class="faq-panel" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3" hidden>
-              <p>
-                If you have an internal developer or content writer and want a clear diagnostic first (including Google Business Profile eligibility), start with the <strong>AI Visibility Audit ($149)</strong>. If you want us to handle both the diagnostic and hands-on schema, page restructuring, and eligible GBP optimization, choose <strong>AI Visibility Growth ($499)</strong>.
-              </p>
-            </div>
-          </div>
-
-          <div class="faq-item" data-faq-cat="ai">
-            <h3>
-              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-4" id="faq-btn-4">
-                <span>What platforms or tech stacks do you work with?</span>
-                <span class="faq-icon" aria-hidden="true"></span>
-              </button>
-            </h3>
-            <div class="faq-panel" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4" hidden>
-              <p>
-                We work across static HTML sites, WordPress, Webflow, Shopify, headless CMS setups, and custom web applications. Recommendations and JSON-LD payloads are delivered cleanly so your team—or ours—can deploy them without fragile plugins.
-              </p>
-            </div>
-          </div>
-
-          <div class="faq-item" data-faq-cat="ai">
-            <h3>
-              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-5" id="faq-btn-5">
-                <span>Do you work with international clients across time zones?</span>
-                <span class="faq-icon" aria-hidden="true"></span>
-              </button>
-            </h3>
-            <div class="faq-panel" id="faq-panel-5" role="region" aria-labelledby="faq-btn-5" hidden>
-              <p>
-                Yes. CiteAnvil operates remotely for international businesses, with asynchronous documentation and structured briefs designed to collaborate smoothly across North America, Europe, APAC, and other regions.
-              </p>
-            </div>
-          </div>
-
-          <div class="faq-item" data-faq-cat="ai">
-            <h3>
-              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-6" id="faq-btn-6">
-                <span>What do you need from us to get started?</span>
-                <span class="faq-icon" aria-hidden="true"></span>
-              </button>
-            </h3>
-            <div class="faq-panel" id="faq-panel-6" role="region" aria-labelledby="faq-btn-6" hidden>
-              <p>
-                To begin an audit, we only need your public website URL, your priority services or products, the regions you serve, and (if applicable) your Google Business Profile link. For implementation packages, we coordinate authorized CMS or profile manager access once scope is agreed—we never ask for your personal Google password.
-              </p>
-            </div>
-          </div>
-
-          <div class="faq-group-heading" data-faq-group="gbp">Google Business Profile &amp; Local Search</div>
-
-          <div class="faq-item" data-faq-cat="gbp">
-            <h3>
-              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-7" id="faq-btn-7">
-                <span>What is Google Business Profile?</span>
-                <span class="faq-icon" aria-hidden="true"></span>
-              </button>
-            </h3>
-            <div class="faq-panel" id="faq-panel-7" role="region" aria-labelledby="faq-btn-7" hidden>
-              <p>
-                Google Business Profile (GBP) is a free listing tool from Google that lets eligible businesses manage how their accurate business details—such as name, location or service area, hours, phone number, website, services, photos, and customer reviews—appear across Google Search and Google Maps.
-              </p>
-            </div>
-          </div>
-
-          <div class="faq-item" data-faq-cat="gbp">
-            <h3>
-              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-8" id="faq-btn-8">
-                <span>Does every business qualify for a Google Business Profile?</span>
-                <span class="faq-icon" aria-hidden="true"></span>
-              </button>
-            </h3>
-            <div class="faq-panel" id="faq-panel-8" role="region" aria-labelledby="faq-btn-8" hidden>
-              <p>
-                No. Under Google's eligibility guidelines, a business must make in-person contact with customers during its stated hours—either at a staffed physical storefront, as a hybrid business serving customers both at a location and on-site, or as a legitimate service-area business traveling to customers. Virtual offices, P.O. boxes, and unstaffed co-working mail drops do not qualify as storefronts.
-              </p>
-            </div>
-          </div>
-
-          <div class="faq-item" data-faq-cat="gbp">
-            <h3>
-              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-9" id="faq-btn-9">
-                <span>Can online-only businesses create a Google Business Profile?</span>
-                <span class="faq-icon" aria-hidden="true"></span>
-              </button>
-            </h3>
-            <div class="faq-panel" id="faq-panel-9" role="region" aria-labelledby="faq-btn-9" hidden>
-              <p>
-                No. Businesses that operate exclusively online without in-person customer contact are not eligible for a Google Business Profile under Google's current policies. When an audit identifies an online-only business, we clearly flag GBP as not applicable and focus instead on website SEO, AEO, GEO, structured data, and brand authority.
-              </p>
-            </div>
-          </div>
-
-          <div class="faq-item" data-faq-cat="gbp">
-            <h3>
-              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-10" id="faq-btn-10">
-                <span>Can CiteAnvil create or claim a profile for my business?</span>
-                <span class="faq-icon" aria-hidden="true"></span>
-              </button>
-            </h3>
-            <div class="faq-panel" id="faq-panel-10" role="region" aria-labelledby="faq-btn-10" hidden>
-              <p>
-                Yes—if your business passes our eligibility assessment. We guide you through creating or claiming the profile under <strong>your own Google account</strong> so you retain full primary ownership, prepare accurate information, and help you understand Google's verification steps. We never request or store your Google password or verification codes, and because Google alone decides verification approval, we never guarantee verification.
-              </p>
-            </div>
-          </div>
-
-          <div class="faq-item" data-faq-cat="gbp">
-            <h3>
-              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-11" id="faq-btn-11">
-                <span>What happens if my business profile is suspended?</span>
-                <span class="faq-icon" aria-hidden="true"></span>
-              </button>
-            </h3>
-            <div class="faq-panel" id="faq-panel-11" role="region" aria-labelledby="faq-btn-11" hidden>
-              <p>
-                If a profile is suspended or disabled, we review it against Google's representation guidelines—checking for issues such as business name keyword stuffing, ineligible address types, duplicate listings, or mismatched website details—and help you correct the profile and organize supporting business documentation for your appeal. Reinstatement decisions rest solely with Google and cannot be guaranteed.
-              </p>
-            </div>
-          </div>
-
-          <div class="faq-item" data-faq-cat="gbp">
-            <h3>
-              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-12" id="faq-btn-12">
-                <span>Can you optimize an existing Google Business Profile?</span>
-                <span class="faq-icon" aria-hidden="true"></span>
-              </button>
-            </h3>
-            <div class="faq-panel" id="faq-panel-12" role="region" aria-labelledby="faq-btn-12" hidden>
-              <p>
-                Yes. Once you grant CiteAnvil authorized manager access (we never request or store your Google password or verification codes), we audit and refine your business name accuracy, primary and secondary categories, business description, services, hours, attributes, service areas, photos, and website alignment.
-              </p>
-            </div>
-          </div>
-
-          <div class="faq-item" data-faq-cat="gbp">
-            <h3>
-              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-13" id="faq-btn-13">
-                <span>Do you help businesses manage customer reviews?</span>
-                <span class="faq-icon" aria-hidden="true"></span>
-              </button>
-            </h3>
-            <div class="faq-panel" id="faq-panel-13" role="region" aria-labelledby="faq-btn-13" hidden>
-              <p>
-                Yes—strictly through policy-compliant practices. We help design ethical review-request workflows for real customers, establish response guidelines, and draft professional replies to positive and negative feedback. We never create fake reviews, buy reviews, offer incentives, or selectively suppress negative reviews.
-              </p>
-            </div>
-          </div>
-
-          <div class="faq-item" data-faq-cat="gbp">
-            <h3>
-              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-14" id="faq-btn-14">
-                <span>How does Google Business Profile optimization support local search?</span>
-                <span class="faq-icon" aria-hidden="true"></span>
-              </button>
-            </h3>
-            <div class="faq-panel" id="faq-panel-14" role="region" aria-labelledby="faq-btn-14" hidden>
-              <p>
-                An accurate Google Business Profile reinforces your entity details when paired with consistent Name, Address, and Phone (NAP) information on your website, dedicated local landing pages, <code>LocalBusiness</code> structured data, and consistent directory listings. Together, these signals make your services and coverage easier for both search engines and AI assistants to verify.
-              </p>
-            </div>
-          </div>
-
-          <div class="faq-item" data-faq-cat="gbp">
-            <h3>
-              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-15" id="faq-btn-15">
-                <span>Do you guarantee Google Maps rankings?</span>
-                <span class="faq-icon" aria-hidden="true"></span>
-              </button>
-            </h3>
-            <div class="faq-panel" id="faq-panel-15" role="region" aria-labelledby="faq-btn-15" hidden>
-              <p>
-                No. Google Business Profile optimisation is separate from guaranteed Google rankings. Local pack and Google Maps results depend on searcher proximity, relevance, prominence, competition, and Google's evolving algorithms. No ethical agency can guarantee Maps rankings, calls, reviews, or leads. We focus on ensuring accurate representation, technical completeness, and strong local signals.
-              </p>
-            </div>
-          </div>
-
-          <div class="faq-item" data-faq-cat="gbp">
-            <h3>
-              <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-16" id="faq-btn-16">
-                <span>How long does optimization take?</span>
-                <span class="faq-icon" aria-hidden="true"></span>
-              </button>
-            </h3>
-            <div class="faq-panel" id="faq-panel-16" role="region" aria-labelledby="faq-btn-16" hidden>
-              <p>
-                An initial eligibility and profile audit is typically completed within a few business days. Full implementation of agreed website and GBP updates under AI Visibility Growth generally takes 1 to 2 weeks depending on client sign-off and verification timing, while Google's own verification or re-indexing timelines vary independently.
-              </p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 9. Contact & Enquiry Section -->
-    <section class="section section-stone" id="contact" aria-labelledby="contact-heading">
-      <div class="container">
-        <div class="contact-grid">
-          <div class="contact-info reveal">
-            <p class="section-eyebrow">Contact &amp; Enquiry</p>
-            <h2 id="contact-heading" class="section-title">Start a conversation about your visibility</h2>
-            <p class="body-copy">
-              Share your website URL and select the scope you are considering. Tell us where your business operates and which services matter most to your growth.
-            </p>
-
-            <div class="contact-steps-card">
-              <h3>What happens when you prepare an enquiry</h3>
-              <ul>
-                <li><strong>1. Choose a package or service:</strong> Audit ($149), Growth ($499), Partner ($750/mo), or Google Business Profile Setup &amp; Local Search Optimization.</li>
-                <li><strong>2. Share your URL &amp; goals:</strong> Outline your core offerings, physical or service-area footprint (if local), and target markets.</li>
-                <li><strong>3. Copy your structured brief:</strong> Because this static site has no backend configured yet, submitting generates a formatted brief ready to copy and send via your preferred channel.</li>
-              </ul>
-            </div>
-
-            <div class="static-Notice" role="status">
-              <div class="static-notice-badge">Static Preview Notice</div>
-              <p>
-                Backend form submission is <strong>not configured</strong> on this static build. Submitting the form validates your details locally and generates a copyable enquiry summary—no information is transmitted to or stored on a server.
-              </p>
-            </div>
-          </div>
-
-          <div class="contact-form-wrap reveal">
-            <form id="enquiry-form" class="enquiry-form" novalidate>
-              <div class="form-banner" role="note">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-                  <circle cx="12" cy="12" r="9" stroke="currentColor" stroke-width="1.8"/>
-                  <path d="M12 8v5m0 3h.01" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/>
-                </svg>
-                <span>Demo Form Mode: Backend submission is not configured. Use this form to validate &amp; export your enquiry brief.</span>
-              </div>
-
-              <div class="form-row">
-                <div class="form-field">
-                  <label for="full-name">Full Name <span class="req">*</span></label>
-                  <input type="text" id="full-name" name="fullName" placeholder="Jordan Taylor" autocomplete="name" required>
-                  <span class="field-error" id="error-full-name" aria-live="polite"></span>
-                </div>
-
-                <div class="form-field">
-                  <label for="work-email">Work Email <span class="req">*</span></label>
-                  <input type="email" id="work-email" name="workEmail" placeholder="name@company.com" autocomplete="email" required>
-                  <span class="field-error" id="error-work-email" aria-live="polite"></span>
-                </div>
-              </div>
-
-              <div class="form-row">
-                <div class="form-field">
-                  <label for="website-url">Company Website URL <span class="req">*</span></label>
-                  <input type="url" id="website-url" name="websiteUrl" placeholder="https://yourcompany.com" autocomplete="url" required>
-                  <span class="field-error" id="error-website-url" aria-live="polite"></span>
-                </div>
-
-                <div class="form-field">
-                  <label for="package-select">Service or Package Option</label>
-                  <select id="package-select" name="package">
-                    <option value="AI Visibility Audit ($149)">AI Visibility Audit — $149 (One-time)</option>
-                    <option value="AI Visibility Growth ($499)">AI Visibility Growth — $499 (One-time project)</option>
-                    <option value="AI Visibility Partner ($750/month)">AI Visibility Partner — $750/month</option>
-                    <option value="Google Business Profile Setup & Local Search Optimization">Google Business Profile Setup &amp; Local Search Optimization</option>
-                    <option value="Local Search Optimization">Local Search Optimization</option>
-                    <option value="General Enquiry / Unsure">General Enquiry / Help Me Choose</option>
-                  </select>
-                </div>
-              </div>
-
-              <div class="form-field">
-                <label for="primary-market">Target Markets / Regions</label>
-                <input type="text" id="primary-market" name="primaryMarket" placeholder="e.g., Global English, UK &amp; EU, North America">
-              </div>
-
-              <div class="form-field">
-                <label for="project-notes">Project Context &amp; Goals <span class="req">*</span></label>
-                <textarea id="project-notes" name="projectNotes" rows="4" placeholder="Briefly describe your business, priority pages, or current discoverability questions." required></textarea>
-                <span class="field-error" id="error-project-notes" aria-live="polite"></span>
-              </div>
-
-              <div class="form-actions">
-                <button type="submit" class="btn btn-gold btn-lg btn-full">
-                  Generate Enquiry Summary
-                </button>
-              </div>
-            </form>
-
-            <!-- Client-Side Result / Copyable Brief Panel -->
-            <div class="enquiry-output" id="enquiry-output" hidden aria-live="polite">
-              <div class="output-header">
-                <div>
-                  <span class="output-badge">Not Sent to Server — Backend Unconfigured</span>
-                  <h3>Your Enquiry Brief is Ready</h3>
-                </div>
-                <button type="button" class="btn btn-outline-dark btn-sm" id="reset-form-btn">Edit Details</button>
-              </div>
-              <p class="output-note">
-                Because backend form processing is not configured on this static site, your enquiry was not submitted online. Copy your formatted summary below to send through your connected email or messaging channel once configured.
-              </p>
-              <pre class="brief-preview" id="brief-preview"></pre>
-              <div class="output-actions">
-                <button type="button" class="btn btn-forest" id="copy-brief-btn">Copy Enquiry Brief</button>
-                <span class="copy-feedback" id="copy-feedback" role="status"></span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- 10. Professional Footer -->
-  <footer class="site-footer">
-    <div class="container">
-      <div class="footer-top">
-        <div class="footer-brand">
-          <a href="#top" class="brand brand-footer">
-            <svg class="brand-mark" width="34" height="34" viewBox="0 0 64 64" fill="none" aria-hidden="true">
-              <rect width="64" height="64" rx="14" fill="#173D32"/>
-              <path d="M23 18H17V46H23" stroke="#D5A64A" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M41 18H47V46H41" stroke="#D5A64A" stroke-width="3.75" stroke-linecap="round" stroke-linejoin="round"/>
-              <circle cx="32" cy="32" r="5.5" fill="#F7F5EF"/>
-            </svg>
-            <span class="brand-text">
-              <span class="brand-name text-ivory">CiteAnvil</span>
-              <span class="brand-sub text-gold">Be the Answer. Earn the Citation.</span>
-            </span>
-          </a>
-          <p class="footer-desc">
-            CiteAnvil helps businesses improve AI search visibility and implement intelligent automation systems that make business operations more efficient.
-          </p>
-        </div>
-
-        <div class="footer-col">
-          <h4>Services</h4>
-          <ul>
-            <li><a href="#services">AI Search, AEO &amp; GEO</a></li>
-            <li><a href="./ai-automation/">AI Automation &amp; Business Systems</a></li>
-            <li><a href="#services">Technical SEO &amp; Structured Data</a></li>
-            <li><a href="#gbp-service">Google Business Profile Setup &amp; Local Search Optimization</a></li>
-            <li><a href="#gbp-service">Local Search Optimization</a></li>
-            <li><a href="./ai-automation/demos/">Automation Demonstrations</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h4>Packages &amp; Proof</h4>
-          <ul>
-            <li><a href="#packages">AI Visibility Audit ($149)</a></li>
-            <li><a href="#packages">AI Visibility Growth ($499)</a></li>
-            <li><a href="#packages">AI Visibility Partner ($750/mo)</a></li>
-            <li><a href="#sample-work">Sample Work Concepts</a></li>
-          </ul>
-        </div>
-
-        <div class="footer-col">
-          <h4>Explore &amp; Enquire</h4>
-          <ul>
-            <li><a href="#about">About CiteAnvil</a></li>
-            <li><a href="./ai-automation/">AI Automation Division</a></li>
-            <li><a href="#process">Working Process</a></li>
-            <li><a href="#faq">FAQ (AI &amp; GBP)</a></li>
-            <li><a href="#contact">Enquiry Brief Builder</a></li>
-          </ul>
-          <p class="footer-disclosure">
-            Static GitHub Pages edition. Direct contact channels are intentionally omitted until backend submission is connected.
-          </p>
-        </div>
-      </div>
-
-      <div class="footer-bottom">
-        <p>&copy; <span id="current-year">2026</span> CiteAnvil. All rights reserved.</p>
-        <p class="footer-disclaimer">
-          Sample projects are illustrative demonstrations. No AI citation, ranking, or traffic outcome is guaranteed.
-        </p>
-      </div>
-    </div>
-  </footer>
-
-  <!-- Sample Architecture Modal -->
-  <div class="modal-backdrop" id="sample-modal" hidden role="dialog" aria-modal="true" aria-labelledby="modal-title">
-    <div class="modal-card">
-      <div class="modal-header">
-        <div>
-          <span class="sample-label" id="modal-badge">Sample Work Demonstration</span>
-          <h3 id="modal-title" class="modal-title"></h3>
-        </div>
-        <button type="button" class="modal-close" id="modal-close" aria-label="Close sample brief">&times;</button>
-      </div>
-      <div class="modal-body" id="modal-body"></div>
-      <div class="modal-footer">
-        <span class="modal-footnote">Illustrative concept study — not a live client engagement.</span>
-        <a href="#contact" class="btn btn-gold btn-sm" id="modal-enquire-btn">Request Similar Scope</a>
-      </div>
-    </div>
-  </div>
-
-  <script src="./script.js"></script>
+<header><div class="wrap nav">
+<a class="logo" href="#top">Cite<span>Anvil</span></a>
+<nav aria-label="Primary">
+<a href="#audit">The Audit</a><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="./work/">Our Work</a><a href="#process">Process</a><a href="#who">Who it’s for</a><a href="#faq">FAQ</a>
+</nav>
+<a class="btn" href="#mini-check">Free mini-check</a>
+</div></header>
+
+<main id="top">
+<div class="hero"><div class="wrap">
+<p class="eyebrow">AI Search Visibility · UK · USA · Canada · Australia · Europe</p>
+<h1>Be the Answer.<br><em>Earn the Citation.</em></h1>
+<p class="lede">When buyers ask AI who to hire, are you named, cited and described correctly — or is your competitor? Monitoring tools show you the problem. CiteAnvil shows you the evidence, then fixes the gaps that keep you out of the answer.</p>
+<div class="hero-cta">
+<a class="btn" href="#mini-check">Get my free 5-question mini-check</a>
+<a class="btn ghost" href="#pricing">See audit pricing</a>
+</div>
+<p class="micro"><strong>Published prices, no demo gate:</strong> Snapshot £295 · Audit £595 · Sprint from £1,250 · Partner from £795/mo — entry fees credited forward. No guaranteed rankings. No invented case studies. Evidence first.</p>
+</div></div>
+
+<section id="problem"><div class="wrap">
+<p class="kicker">The problem</p>
+<h2>Buyers now shortlist you inside an AI answer — before they ever visit your website.</h2>
+<p class="sub">If AI cannot clearly understand who you are, what you sell, where you operate and why you are credible, it recommends someone it understands better. Most businesses have never checked what AI actually says about them.</p>
+<div class="grid c3" style="margin-top:30px">
+<div class="card"><p class="tag">Invisible</p><h3>You are not named</h3><p>Competitors appear in the answer. You do not. The buyer never knows you exist.</p></div>
+<div class="card"><p class="tag">Misdescribed</p><h3>AI gets you wrong</h3><p>Outdated services, wrong locations, confused entities, weak or missing proof.</p></div>
+<div class="card"><p class="tag">Uncited</p><h3>No source worth quoting</h3><p>Your pages are not structured so answer engines can retrieve, trust and cite them.</p></div>
+</div>
+</div></section>
+
+<section id="markets"><div class="wrap">
+<p class="kicker">Five markets, one standard of evidence</p>
+<h2>Tested in your market, in your buyers’ language.</h2>
+<p class="sub">AI answers differ by country, city and language. Every Snapshot and Audit states the market it tested, the engines used, how many times each question was run, and shows the raw answers — always, sometimes or never cited, never a fake-precise score.</p>
+<div style="margin:22px 0"><span class="pill">United Kingdom</span><span class="pill">United States</span><span class="pill">Canada</span><span class="pill">Australia</span><span class="pill">Eurozone</span></div>
+<div class="grid c3">
+<div class="card"><h3>“Does ChatGPT know we exist?”</h3><p>We test the questions your buyers actually ask, in your market, and name who AI recommends instead of you.</p></div>
+<div class="card"><h3>“AI gets our facts wrong.”</h3><p>Wrong prices, services, locations and credentials are logged, sourced and corrected at the pages and profiles AI reads.</p></div>
+<div class="card"><h3>“Our dashboard never fixed anything.”</h3><p>Monitoring is not marketing. Every engagement ships fixes: pages, structured data, profiles, citations — then re-tests.</p></div>
+</div>
+</div></section>
+
+<section id="mini-check"><div class="wrap">
+<div class="grid c2">
+<div>
+<p class="kicker">Start free</p>
+<h2>The 5-question AI visibility mini-check</h2>
+<p class="sub">Tell us who you are and who you compete with. We test five buyer-style questions and report back three things:</p>
+<ul>
+<li><span class="check">✓</span> Whether AI names your business</li>
+<li><span class="check">✓</span> Which competitors it names instead</li>
+<li><span class="check">✓</span> Any facts it gets wrong about you</li>
+</ul>
+<p class="note">This is a diagnostic sample, not a ranking promise. If the mini-check shows a real gap, the full audit maps every fix in priority order.</p>
+</div>
+<div class="card">
+<h3>Request your mini-check</h3>
+<form data-lead-form data-endpoint="/api/lead" data-source="mini-check">
+<input type="hidden" name="interest" value="Free mini-check">
+<label>Your name<input name="name" required autocomplete="name"></label>
+<label>Work email<input name="email" type="email" required autocomplete="email"></label>
+<label>Business name<input name="company" required autocomplete="organization" placeholder="e.g. Example Advisory"></label>
+<label>Website<input name="website" required inputmode="url" placeholder="example.com"></label>
+<label>Top competitor (optional)<input name="competitor" placeholder="Who should AI name instead of you?"></label>
+<label>What do buyers ask AI before hiring someone like you?<textarea name="goal" rows="3" placeholder="e.g. Best private clinic in London for… We want to be cited for…"></textarea></label>
+<label>Budget if the audit shows a real gap (optional)
+<select name="budget"><option value="">Not sure yet</option><option value="300">Under £595</option><option value="595">£595–£1,499</option><option value="1500">£1,500–£2,500</option><option value="2500">£2,500+</option></select></label>
+<label aria-hidden="true" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden">Leave this field empty<input name="website_confirm" tabindex="-1" autocomplete="off"></label>
+<label class="micro" style="display:flex;gap:10px;align-items:flex-start"><input type="checkbox" name="consent" required style="width:auto;margin-top:3px">Use these details to reply about my mini-check and relevant CiteAnvil services.</label>
+<button class="btn" type="submit">Send my mini-check request</button>
+<p class="micro" data-form-status role="status"></p>
+</form>
+</div>
+</div>
+</div></section>
+
+<section id="audit"><div class="wrap">
+<p class="kicker">The proof product</p>
+<h2>The AI Visibility Audit: evidence, not opinions.</h2>
+<p class="sub">A manual, evidence-led diagnostic powered by the CitationForge audit process. You see exactly how search engines and AI answer experiences interpret your brand — and what to fix first.</p>
+<div class="grid c3" style="margin-top:30px">
+<div class="card"><h3>Buyer-question testing</h3><p>Your highest-value buyer questions tested across AI answer experiences, with competitors benchmarked side by side.</p></div>
+<div class="card"><h3>Entity &amp; fact check</h3><p>Are you described accurately? Services, locations, credentials, offers — and every material error flagged.</p></div>
+<div class="card"><h3>Citation gap analysis</h3><p>Which sources AI cites in your category, why competitors earn those citations, and where you can realistically win them.</p></div>
+<div class="card"><h3>Technical readiness</h3><p>Crawlability, semantic structure, metadata and structured data (Organization, LocalBusiness, Service, FAQ) reviewed.</p></div>
+<div class="card"><h3>Answer-ready content</h3><p>Priority pages assessed for direct answers, comparison clarity and extractable proof.</p></div>
+<div class="card"><h3>Prioritised fix list</h3><p>A ranked action plan: what to fix, in what order, and what each fix is for. Walkthrough call included.</p></div>
+</div>
+</div></section>
+
+
+<section id="services"><div class="wrap">
+<p class="kicker">More than visibility</p>
+<h2>Three disciplines. One connected digital growth partner.</h2>
+<p class="sub">AI visibility is where most engagements start, because that is where buyers now shortlist. The same team builds the systems and the site behind the citation.</p>
+<div class="grid c3" style="margin-top:30px">
+<div class="card"><p class="tag">Discipline 01</p><h3>AI Search Visibility</h3><p>Strengthen how search engines and AI-powered answer experiences understand, evaluate and reference your business.</p><ul><li>AI visibility audits and monitoring</li><li>AEO, GEO and technical optimisation</li><li>Technical SEO and structured data</li><li>Google Business Profile and local search</li></ul><p><a href="#audit">Explore AI visibility →</a></p></div>
+<div class="card"><p class="tag">Discipline 02</p><h3>AI Automation &amp; Business Systems</h3><p>Connect your tools, streamline repetitive work and deploy practical AI-assisted systems around the way your business operates.</p><ul><li>AI agents and customer assistants</li><li>Lead, CRM and sales automation</li><li>Workflow and follow-up systems</li></ul><p><a href="./ai-automation/">Explore AI automation →</a></p></div>
+<div class="card"><p class="tag">Discipline 03</p><h3>Website Design &amp; Development</h3><p>Build a credible, conversion-focused digital presence with thoughtful design, responsive development and useful business functionality.</p><ul><li>Corporate websites and landing pages</li><li>E-commerce and portfolio websites</li><li>Answer-ready service and proof pages</li></ul><p><a href="./website-design/">Explore website services →</a></p></div>
+</div>
+<p class="note" style="margin-top:24px">Local business? Google Business Profile setup, optimisation and local search integration are part of the visibility discipline, run with strict eligibility and compliance guardrails. <a href="#contact">Enquire about GBP &amp; local SEO →</a> · <a href="./work/">See selected projects and builds →</a></p>
+</div></section>
+
+<section id="pricing"><div class="wrap">
+<p class="kicker">Pricing</p>
+<h2>Published prices. No demo gate. No 12-month lock-in.</h2>
+<p class="sub">UK agency audits typically start around £600 and US GEO retainers at $2,500+/month (published-price surveys, Dec 2026). CiteAnvil is specialist work at SME price, in GBP with approximate equivalents: £295 ≈ $375 / €345 · £595 ≈ $755 / €695 · £795 ≈ $1,010 / €930. Entry fees are credited forward, so starting small never wastes money.</p>
+<div class="grid c2" style="margin-top:30px">
+<div class="card"><p class="tag">Fastest yes · 48–72 hours</p><h3>Visibility Snapshot</h3><p class="price">£295 <small>one-time</small></p><ul><li>10 buyer questions in your market, run repeatedly</li><li>Competitor snapshot: who AI names instead</li><li>Wrong-facts log + top-5 fixes</li><li>30-minute walkthrough call</li><li><strong>Credited in full</strong> toward Audit or Sprint within 30 days</li></ul><a class="btn ghost" href="#contact">Start with the Snapshot</a></div>
+<div class="card featured"><p class="tag">Founding cohort · 5 working days</p><h3>AI Visibility Audit</h3><p class="price">£595 <small>one-time · standard £750</small></p><ul><li>Full buyer-question testing + competitor benchmark</li><li>Entity, fact and citation-gap analysis</li><li>Technical + structured-data review</li><li>Prioritised fix list + walkthrough call</li><li>Split payment available</li><li><strong>Credited in full</strong> toward a Sprint within 30 days</li></ul><a class="btn" href="#contact">Book the audit</a></div>
+<div class="card"><p class="tag">Implementation · fixed scope &amp; end date</p><h3>Citation Sprint</h3><p class="price">from £1,250 <small>fixed scope</small></p><ul><li>Up to 5 priority pages rebuilt answer-first</li><li>Structured data implemented and validated</li><li>Google Business Profile / local fixes where eligible</li><li>Attribution pack: AI-referral tracking wired up</li><li>Before/after re-test with raw answers</li><li>Page not cited in 6 weeks? We refresh it free, once</li></ul><a class="btn ghost" href="#contact">Scope my sprint</a></div>
+<div class="card"><p class="tag">Ongoing · counted deliverables</p><h3>Visibility Partner</h3><p class="price">£795 <small>/ month founding, then £995 · upper tier £1,995</small></p><ul><li>25–60 buyer questions tracked in your market</li><li>Monthly fixes and answer-ready content</li><li>Competitor citation tracking</li><li>Monthly report: leads and evidence, not vanity scores</li><li>Month-to-month after the first 3 months, 30 days’ notice</li><li>You own every asset and account</li></ul><a class="btn ghost" href="#contact">Discuss partnership</a></div>
+</div>
+<p class="note" style="margin-top:26px">Discipline starter prices: Google Business Profile setup/optimisation from £295 · local visibility from £495/mo · landing page from £695 · business website from £1,495 · automation audit £295 credited. White-label audits for agencies available. We never guarantee verification, rankings or AI placement — nobody ethical can. We guarantee the work, the evidence and the re-measurement.</p>
+</div></section>
+
+<section id="who"><div class="wrap">
+<p class="kicker">Who it’s for</p>
+<h2>Built for firms where one client pays for the work.</h2>
+<div style="margin:22px 0">
+<span class="pill">Clinics &amp; healthcare</span><span class="pill">Legal &amp; finance advisers</span><span class="pill">B2B SaaS</span><span class="pill">Consultancies</span><span class="pill">Multi-location brands</span><span class="pill">Agencies (white-label)</span>
+</div>
+<div class="grid c2">
+<div class="card"><h3>A good fit if…</h3><ul><li>Your average client is worth £1,000+</li><li>Buyers research before they enquire</li><li>Competitors are being recommended ahead of you</li><li>You want evidence before committing to a retainer</li></ul></div>
+<div class="card"><h3>Not a fit if…</h3><ul><li>You want guaranteed AI rankings</li><li>You need fake reviews or policy shortcuts</li><li>Your offer is not yet clear enough to describe</li><li>You only compete on being cheapest</li></ul></div>
+</div>
+</div></section>
+
+<section id="process"><div class="wrap">
+<p class="kicker">Process</p>
+<h2>The CitationForge method: prompts to proof.</h2>
+<div class="grid c2 steps" style="margin-top:30px">
+<div class="card step"><h3>Prompts</h3><p>Buyer questions from your real enquiries, frozen into a test set for your market — not AI-generated prompt lists.</p></div>
+<div class="card step"><h3>Answers &amp; sources</h3><p>Each question run repeatedly across engines. Raw answers, cited sources and wrong facts, shown in full.</p></div>
+<div class="card step"><h3>Fixes</h3><p>You approve, we implement: pages, structured data, profiles and citations that AI can retrieve and trust.</p></div>
+<div class="card step"><h3>Re-test</h3><p>The same frozen questions re-run at 30/60/90 days. Always, sometimes or never cited — movement you can verify.</p></div>
+</div>
+</div></section>
+
+<section id="faq"><div class="wrap">
+<p class="kicker">FAQ</p>
+<h2>Straight answers.</h2>
+<details><summary>Can you guarantee AI will recommend us?</summary><p>No — and be suspicious of anyone who does. We strengthen how clearly AI systems can understand, verify and cite your business, and we measure the change with before/after testing.</p></details>
+<details><summary>What is AEO / GEO in plain English?</summary><p>Answer Engine Optimisation and Generative Engine Optimisation: structuring your website, content and business facts so AI answer experiences can retrieve, trust and reference you accurately.</p></details>
+<details><summary>Do you need access to our website?</summary><p>Not for the audit. For a Citation Sprint we work under client-owned access, with every change documented.</p></details>
+<details><summary>What about Google Business Profile?</summary><p>We check eligibility first and only assist eligible businesses, following Google’s policies. It is an add-on to AI visibility work, not a shortcut around the rules.</p></details>
+<details><summary>How fast will we see results?</summary><p>The audit is delivered as a prioritised plan with a walkthrough. Implementation changes are re-tested after the sprint; AI systems update on their own schedules, so we report observed change, not promises.</p></details>
+</div></section>
+
+<section id="contact"><div class="wrap">
+<div class="grid c2">
+<div>
+<p class="kicker">Contact</p>
+<h2>Tell us what buyers ask AI about your market.</h2>
+<p class="sub">Remote-first across the UK, USA, Canada, Australia and Europe, async-friendly across time zones. Tell us your business, your market and your top competitor — we will reply with next steps and whether the work is worth your money.</p>
+<p class="micro">Prefer email? Use the form and we will reply from our studio inbox.</p>
+</div>
+<div class="card">
+<form data-lead-form data-endpoint="/api/lead" data-source="contact">
+<label>Your name<input name="name" required autocomplete="name"></label>
+<label>Work email<input name="email" type="email" required autocomplete="email"></label>
+<label>Business name<input name="company" required autocomplete="organization"></label>
+<label>Website<input name="website" required inputmode="url" placeholder="example.com"></label>
+<label>I’m interested in
+<select name="interest"><option>Free mini-check</option><option>Visibility Snapshot (£295)</option><option>AI Visibility Audit (£595 founding)</option><option>Citation Sprint (from £1,250)</option><option>Visibility Partner (£795–£1,995/mo)</option><option>White-label audits for our agency</option><option>Something else</option></select></label>
+<label>Budget range
+<select name="budget"><option value="">Use my interest above</option><option value="300">Under £595</option><option value="595">£595–£1,499</option><option value="1500">£1,500–£2,500</option><option value="2500">£2,500+</option></select></label>
+<label>What do you want AI assistants to cite you for?<textarea name="goal" rows="2" placeholder="e.g. Best … in … for …"></textarea></label>
+<label>Business, market and top competitor<textarea name="message" rows="4" required></textarea></label>
+<label aria-hidden="true" style="position:absolute;left:-9999px;top:auto;width:1px;height:1px;overflow:hidden">Leave this field empty<input name="website_confirm" tabindex="-1" autocomplete="off"></label>
+<label class="micro" style="display:flex;gap:10px;align-items:flex-start"><input type="checkbox" name="consent" required style="width:auto;margin-top:3px">Use these details to reply about my enquiry and relevant CiteAnvil services.</label>
+<button class="btn" type="submit">Send enquiry</button>
+<p class="micro" data-form-status role="status"></p>
+</form>
+</div>
+</div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<p><strong style="color:var(--ink)">CiteAnvil</strong> — Be the Answer. Earn the Citation.</p>
+<p>AI visibility, automation and website services for businesses in the UK, USA, Canada, Australia and Europe. Policy-compliant, evidence-led, no guaranteed placements.</p><p><a href="#services">Services</a> · <a href="./ai-automation/">AI Automation</a> · <a href="./website-design/">Website Services</a> · <a href="./work/">Our Work</a> · <a href="#contact">Start an enquiry</a></p>
+<p class="micro">© <span data-year></span> CiteAnvil. AI search visibility, measured honestly.</p>
+</div></footer>
+
+<script>
+document.querySelectorAll('[data-year]').forEach(e=>e.textContent=new Date().getFullYear());
+document.querySelectorAll('form[data-lead-form]').forEach(form=>{
+  const startedAt=Date.now();
+  form.addEventListener('submit',async ev=>{
+    ev.preventDefault();
+    const status=form.querySelector('[data-form-status]');
+    const button=form.querySelector('button[type="submit"]');
+    const data=Object.fromEntries(new FormData(form).entries());
+    data.source=form.dataset.source||'website';
+    data.page=window.location.href;
+    data.formStartedAt=startedAt;
+    status.textContent='Sending…';
+    if(button)button.disabled=true;
+    try{
+      const r=await fetch(form.dataset.endpoint||'/api/lead',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});
+      const result=await r.json().catch(()=>({}));
+      if(!r.ok){
+        const fieldError=result.fields&&Object.values(result.fields)[0];
+        throw new Error(fieldError||result.error||'Sending failed.');
+      }
+      form.reset();
+      status.textContent=result.message||'Received. We’ll reply with next steps.';
+    }catch(e){
+      status.textContent=(e&&e.message?e.message+' ':'')+'Please check the form and try again.';
+    }finally{
+      if(button)button.disabled=false;
+    }
+  });
+});
+</script>
 </body>
 </html>
