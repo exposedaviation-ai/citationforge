@@ -18,7 +18,7 @@
 a{color:inherit}.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
 header{position:sticky;top:0;z-index:20;background:rgba(12,13,15,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
 .nav{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:16px 0}
-.logo{font-weight:900;letter-spacing:.04em;text-decoration:none;font-size:1.25rem}.logo span{color:var(--accent)}
+.logo{display:flex;align-items:center;gap:11px;text-decoration:none}.logo-mark{width:40px;height:40px;border-radius:10px;background:#123528;display:grid;place-items:center;color:var(--accent2);font-weight:900;font-size:1.05rem;letter-spacing:-.08em}.logo-text{line-height:1.12}.logo-name{font-weight:900;font-size:1.18rem;letter-spacing:.01em}.logo-sub{color:var(--accent2);font-size:.74rem;font-weight:700}
 .nav nav{display:flex;gap:22px;flex-wrap:wrap}.nav nav a{color:var(--muted);text-decoration:none;font-size:.95rem}.nav nav a:hover{color:var(--ink)}
 .btn{display:inline-block;background:var(--accent);color:#171106;font-weight:800;text-decoration:none;padding:13px 22px;border-radius:999px;border:1px solid var(--accent);cursor:pointer;font-size:1rem}
 .btn:hover{background:var(--accent2)}.btn.ghost{background:transparent;color:var(--ink);border-color:var(--line)}.btn.ghost:hover{border-color:var(--accent);color:var(--accent2)}
@@ -54,7 +54,7 @@ footer{border-top:1px solid var(--line);padding:44px 0 60px;color:var(--muted)}
 </head>
 <body>
 <header><div class="wrap nav">
-<a class="logo" href="#top">Cite<span>Anvil</span></a>
+<a class="logo" href="#top" aria-label="CiteAnvil home"><span class="logo-mark" aria-hidden="true">[•]</span><span class="logo-text"><span class="logo-name">CiteAnvil</span><br><span class="logo-sub">AI &amp; Digital Growth Agency</span></span></a>
 <nav aria-label="Primary">
 <a href="#audit">The Audit</a><a href="#services">Services</a><a href="#pricing">Pricing</a><a href="./work/">Our Work</a><a href="#process">Process</a><a href="#who">Who it’s for</a><a href="#faq">FAQ</a>
 </nav>
@@ -234,7 +234,7 @@ footer{border-top:1px solid var(--line);padding:44px 0 60px;color:var(--muted)}
 </main>
 
 <footer><div class="wrap">
-<p><strong style="color:var(--ink)">CiteAnvil</strong> — Be the Answer. Earn the Citation.</p>
+<p><span class="logo-mark" aria-hidden="true" style="display:inline-grid;vertical-align:middle;margin-right:9px">[•]</span><strong style="color:var(--ink)">CiteAnvil</strong> <span style="color:var(--accent2)">AI &amp; Digital Growth Agency</span> — Be the Answer. Earn the Citation.</p>
 <p>AI visibility, automation and website services for businesses in the UK, USA, Canada, Australia and Europe. Policy-compliant, evidence-led, no guaranteed placements.</p><p><a href="#services">Services</a> · <a href="./ai-automation/">AI Automation</a> · <a href="./website-design/">Website Services</a> · <a href="./work/">Our Work</a> · <a href="#contact">Start an enquiry</a></p>
 <p class="micro">© <span data-year></span> CiteAnvil. AI search visibility, measured honestly.</p>
 </div></footer>
