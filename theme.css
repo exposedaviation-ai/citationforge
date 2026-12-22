@@ -1,0 +1,28 @@
+/* CiteAnvil unified theme: matches the relaunched homepage.
+   Loaded after styles.css and each page stylesheet on discipline pages. */
+:root{
+  --forest:#0c0d0f; --forest-deep:#0c0d0f; --forest-mid:#14161a;
+  --gold:#e8a33d; --gold-hover:#ffcf87; --gold-soft:rgba(232,163,61,.14);
+  --ivory:#f4f1ea; --stone:#14161a; --surface-white:#14161a;
+  --charcoal:#f4f1ea; --emerald:#7fd08a; --emerald-soft:rgba(127,208,138,.12);
+  --ink-muted:#b8b2a6; --ink-on-dark:#b8b2a6;
+  --border-light:#2a2e35; --border-strong:#2a2e35; --border-dark:#2a2e35;
+  --font-heading:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --font-body:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;
+  --radius-md:18px; --radius-lg:18px;
+}
+body{background:#0c0d0f;color:#f4f1ea}
+.site-header{background:rgba(12,13,15,.92);backdrop-filter:blur(10px);border-bottom:1px solid #2a2e35}
+.section,.section-ivory,.section-stone,.web-section,.work-section{background:#0c0d0f;color:#f4f1ea;border-top:1px solid #2a2e35}
+.section-title,.section-subtitle,.body-copy{color:inherit}
+.section-subtitle,.body-copy{color:#b8b2a6}
+.section-eyebrow{color:#ffcf87;letter-spacing:.14em;text-transform:uppercase;font-weight:800}
+.automation-service-card,.demo-card,.work-card{background:#14161a;border:1px solid #2a2e35;border-radius:18px;color:#f4f1ea}
+.automation-service-card p,.demo-card p,.work-card p,.work-meta{color:#b8b2a6}
+.btn-gold{background:#e8a33d;color:#171106;border-color:#e8a33d;border-radius:999px;font-weight:800}
+.btn-gold:hover{background:#ffcf87}
+.btn-dark,.btn-outline-light{background:transparent;color:#f4f1ea;border:1px solid #2a2e35;border-radius:999px}
+.btn-dark:hover,.btn-outline-light:hover{border-color:#e8a33d;color:#ffcf87}
+.site-footer{background:#0c0d0f;color:#b8b2a6;border-top:1px solid #2a2e35}
+a{color:#ffcf87}
+.nav-link{color:#b8b2a6}.nav-link:hover{color:#f4f1ea}
