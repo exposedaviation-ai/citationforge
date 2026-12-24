@@ -38,3 +38,31 @@ h1,h2,h3,h4,h5,h6,strong{color:#f4f1ea}
 .work-card ul{color:#b8b2a6}
 .workflow-result,.ticket-item{background:#1a1d22;color:#f4f1ea}
 .suggestion-chips button{background:#1a1d22;color:#f4f1ea;border-color:#2a2e35}
+
+/* Unified footer, pricing strips and form contrast (QA fix 2026-12-24) */
+.ca-footer{display:grid;gap:1rem;padding:2.5rem 0 1.5rem}
+.ca-footer .brand-name{color:#f4f1ea}
+.ca-footer-desc{color:#b8b2a6;max-width:44rem;margin:0;line-height:1.7}
+.ca-footer-nav{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem}
+.ca-footer-nav a{color:#ffcf87;text-decoration:none;font-weight:600;font-size:.92rem}
+.ca-footer-nav a:hover{color:#f4f1ea;text-decoration:underline}
+.ca-footer-legal{color:#b8b2a6;font-size:.85rem;margin:0}
+.ca-footer-legal a{color:#ffcf87}
+.ca-pricing h2{color:#f4f1ea}
+.ca-price-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1.6rem}
+.ca-price-card{background:#14161a;border:1px solid #2a2e35;border-radius:18px;padding:1.5rem;color:#f4f1ea}
+.ca-price-card h3{margin:.1rem 0 .4rem;color:#f4f1ea}
+.ca-price-card p{color:#b8b2a6;line-height:1.65}
+.ca-price{font-size:1.9rem;font-weight:900;color:#f4f1ea!important;margin:.3rem 0}
+.ca-price small{font-size:.85rem;color:#ffcf87;font-weight:700}
+.ca-price-note{color:#b8b2a6;margin-top:1.2rem;line-height:1.7}
+.ca-price-note a{color:#ffcf87;font-weight:700}
+@media(max-width:860px){.ca-price-grid{grid-template-columns:1fr}}
+/* Enquiry form contrast: labels/inputs readable on the dark theme */
+.consultation-form,.demo-panel{background:#14161a;border-color:#2a2e35;color:#f4f1ea}
+.consultation-form label,.demo-panel label{color:#f4f1ea;font-weight:700}
+.consultation-form input,.consultation-form select,.consultation-form textarea,
+.demo-panel input,.demo-panel select,.chat-input-row input{background:#1a1d22;border:1px solid #3a3f47;color:#f4f1ea}
+.consultation-form input::placeholder,.consultation-form textarea::placeholder{color:#9a958a}
+.consultation-form input:focus,.consultation-form select:focus,.consultation-form textarea:focus{outline:2px solid #e8a33d;outline-offset:1px}
+.brief-output{background:#1a1d22;color:#f4f1ea;border-color:#2a2e35}
