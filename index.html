@@ -13,7 +13,7 @@
 {"@context":"https://schema.org","@type":"ProfessionalService","name":"CiteAnvil","slogan":"Be the Answer. Earn the Citation.","description":"AI search visibility audits and implementation for high-ticket B2B and service businesses.","areaServed":["GB","US","CA","AU","DE","FR","NL","IE","ES","IT"],"makesOffer":[{"@type":"Offer","name":"Visibility Snapshot","price":"295","priceCurrency":"GBP"},{"@type":"Offer","name":"AI Visibility Audit","price":"595","priceCurrency":"GBP"},{"@type":"Offer","name":"Citation Sprint","price":"1250","priceCurrency":"GBP"},{"@type":"Offer","name":"Visibility Partner","price":"795","priceCurrency":"GBP"}]}
 </script>
 <style>
-:root{--bg:#0c0d0f;--panel:#14161a;--panel2:#1a1d22;--ink:#f4f1ea;--muted:#b8b2a6;--line:#2a2e35;--accent:#e8a33d;--accent2:#ffcf87;--good:#7fd08a;--radius:18px;--max:1160px}
+:root{--bg:#0c0d0f;--panel:#14161a;--panel2:#1a1d22;--ink:#f4f1ea;--muted:#c9c2b2;--line:#2a2e35;--accent:#e8a33d;--accent2:#ffcf87;--good:#7fd08a;--radius:18px;--max:1160px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
 a{color:inherit}.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
 header{position:sticky;top:0;z-index:20;background:rgba(12,13,15,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
@@ -32,8 +32,8 @@ h1 em{color:var(--accent);font-style:normal}
 section{padding:72px 0;border-top:1px solid var(--line)}
 h2{font-size:clamp(1.9rem,4vw,2.8rem);line-height:1.12;margin:.2em 0 .45em;letter-spacing:-.015em}
 h3{font-size:1.2rem;margin:.2em 0 .4em}.sub{color:var(--muted);max-width:48rem;font-size:1.05rem}
-.grid{display:grid;gap:18px}.grid.c3{grid-template-columns:repeat(3,1fr)}.grid.c2{grid-template-columns:repeat(2,1fr)}
-@media(max-width:860px){.grid.c3,.grid.c2{grid-template-columns:1fr}.nav nav{display:none}}
+.grid{display:grid;gap:18px}.grid.c3{grid-template-columns:repeat(3,1fr)}.grid.c2{grid-template-columns:repeat(2,1fr)}.grid.c4{grid-template-columns:repeat(4,1fr)}@media(max-width:980px){.grid.c4{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:860px){.grid.c3,.grid.c2,.grid.c4{grid-template-columns:1fr}.nav nav{display:none}}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
 .card .tag{color:var(--accent2);font-weight:800;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase}
 .card p,.card li{color:var(--muted)}ul{padding-left:1.15rem}li{margin:.35em 0}
@@ -50,13 +50,29 @@ summary{cursor:pointer;font-weight:800}details p{color:var(--muted)}
 footer{border-top:1px solid var(--line);padding:44px 0 60px;color:var(--muted)}
 .kicker{font-size:.85rem;color:var(--muted);letter-spacing:.1em;text-transform:uppercase;font-weight:800}
 .check{color:var(--good);font-weight:900}
+
+/* Header single-line + footer/contrast QA fix 2026-12-25 */
+header .wrap{max-width:1240px}
+.nav{flex-wrap:nowrap;gap:14px;padding:12px 0}
+.logo{flex:none}.logo-mark{flex:none}.logo-text,.logo-name,.logo-sub{white-space:nowrap}
+.logo-sub{font-size:.68rem}
+.nav nav{flex-wrap:nowrap;gap:14px}
+.nav nav a{font-size:.88rem;white-space:nowrap}
+.nav>.btn{white-space:nowrap;flex:none;padding:10px 16px;font-size:.92rem}
+footer nav{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;margin:14px 0}
+footer nav a{color:var(--accent2);text-decoration:none;font-weight:600;font-size:.92rem}
+footer nav a:hover{color:var(--ink);text-decoration:underline}
+footer .micro{color:#c9c2b2}
+input::placeholder,textarea::placeholder{color:#c9c2b2;opacity:1}
+@media(max-width:1080px){.nav nav{display:none}}
+@media(max-width:680px){.logo-sub{font-size:.62rem}.nav>.btn{padding:8px 12px;font-size:.85rem}}
 </style>
 </head>
 <body>
 <header><div class="wrap nav">
 <a class="logo" href="#top" aria-label="CiteAnvil home"><span class="logo-mark" aria-hidden="true">[•]</span><span class="logo-text"><span class="logo-name">CiteAnvil</span><br><span class="logo-sub">AI &amp; Digital Growth Agency</span></span></a>
 <nav aria-label="Primary">
-<a href="#audit">AI Visibility</a><a href="#services">Services</a><a href="./ai-automation/">AI Automation</a><a href="./website-design/">Website Design</a><a href="./work/">Our Work</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a>
+<a href="#audit">AI Visibility</a><a href="#services">Services</a><a href="./ai-automation/">AI Automation</a><a href="./website-design/">Website Design</a><a href="./work/">Our Work</a><a href="./how-it-works/">How It Works</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a>
 </nav>
 <a class="btn" href="#mini-check">Free mini-check</a>
 </div></header>
@@ -133,7 +149,7 @@ footer{border-top:1px solid var(--line);padding:44px 0 60px;color:var(--muted)}
 <section id="audit"><div class="wrap">
 <p class="kicker">The proof product</p>
 <h2>The AI Visibility Audit: evidence, not opinions.</h2>
-<p class="sub">A manual, evidence-led diagnostic powered by the CitationForge audit process. You see exactly how search engines and AI answer experiences interpret your brand — and what to fix first.</p>
+<p class="sub">A manual, evidence-led diagnostic powered by the CiteAnvil audit process. You see exactly how search engines and AI answer experiences interpret your brand — and what to fix first.</p>
 <div class="grid c3" style="margin-top:30px">
 <div class="card"><h3>Buyer-question testing</h3><p>Your highest-value buyer questions tested across AI answer experiences, with competitors benchmarked side by side.</p></div>
 <div class="card"><h3>Entity &amp; fact check</h3><p>Are you described accurately? Services, locations, credentials, offers — and every material error flagged.</p></div>
@@ -184,13 +200,26 @@ footer{border-top:1px solid var(--line);padding:44px 0 60px;color:var(--muted)}
 
 <section id="process"><div class="wrap">
 <p class="kicker">Process</p>
-<h2>The CitationForge method: prompts to proof.</h2>
+<h2>The CiteAnvil method: prompts to proof.</h2>
 <div class="grid c2 steps" style="margin-top:30px">
 <div class="card step"><h3>Prompts</h3><p>Buyer questions from your real enquiries, frozen into a test set for your market — not AI-generated prompt lists.</p></div>
 <div class="card step"><h3>Answers &amp; sources</h3><p>Each question run repeatedly across engines. Raw answers, cited sources and wrong facts, shown in full.</p></div>
 <div class="card step"><h3>Fixes</h3><p>You approve, we implement: pages, structured data, profiles and citations that AI can retrieve and trust.</p></div>
 <div class="card step"><h3>Re-test</h3><p>The same frozen questions re-run at 30/60/90 days. Always, sometimes or never cited — movement you can verify.</p></div>
 </div>
+</div></section>
+
+<section id="how-it-works"><div class="wrap">
+<p class="kicker">How CiteAnvil fixes it</p>
+<h2>We don’t just recommend. We fix it for you.</h2>
+<p class="sub">The audit shows exactly why AI isn’t naming you. Then we fix every item on that list — technical crawlability, structured data, answer-first pages, brand authority, profiles and citations — and re-audit to prove it worked. Monitoring is not marketing. We do the work.</p>
+<div class="grid c4" style="margin-top:30px">
+<div class="card"><p class="tag">Diagnose</p><h3>Visibility Snapshot</h3><p class="price">£295 <small>credited</small></p><p>How AI answers name, cite and describe you, with wrong facts logged and top fixes ranked.</p></div>
+<div class="card"><p class="tag">Measure fully</p><h3>AI Visibility Audit</h3><p class="price">£595 <small>founding · standard £750</small></p><p>Full 44-criteria assessment, competitor benchmark, buyer-question testing and a sequenced roadmap.</p></div>
+<div class="card featured"><p class="tag">We implement</p><h3>Citation Sprint</h3><p class="price">from £1,250</p><p>You approve, we implement under your access — or hand your developer a precise fix pack. Then we re-audit.</p></div>
+<div class="card"><p class="tag">Stay cited</p><h3>Visibility Partner</h3><p class="price">£795<small>/month founding, then £995</small></p><p>Monthly re-scans, citation monitoring, content and fixes as platforms and competitors shift.</p></div>
+</div>
+<p style="margin-top:24px"><a class="btn" href="./how-it-works/">See how CiteAnvil fixes it →</a></p>
 </div></section>
 
 <section id="faq"><div class="wrap">
@@ -234,8 +263,9 @@ footer{border-top:1px solid var(--line);padding:44px 0 60px;color:var(--muted)}
 </main>
 
 <footer><div class="wrap">
-<p><span class="logo-mark" aria-hidden="true" style="display:inline-grid;vertical-align:middle;margin-right:9px">[•]</span><strong style="color:var(--ink)">CiteAnvil</strong> <span style="color:var(--accent2)">AI &amp; Digital Growth Agency</span> — Be the Answer. Earn the Citation.</p>
-<p>AI visibility, automation and website services for businesses in the UK, USA, Canada, Australia and Europe. Policy-compliant, evidence-led, no guaranteed placements.</p><p><a href="#services">Services</a> · <a href="./ai-automation/">AI Automation</a> · <a href="./website-design/">Website Services</a> · <a href="./work/">Our Work</a> · <a href="#contact">Start an enquiry</a></p>
+<p><a class="logo" href="#top" aria-label="CiteAnvil home"><span class="logo-mark" aria-hidden="true">[•]</span><span class="logo-text"><span class="logo-name">CiteAnvil</span><br><span class="logo-sub">AI &amp; Digital Growth Agency</span></span></a></p>
+<p>Be the Answer. Earn the Citation. AI visibility, automation and website services for businesses in the UK, USA, Canada, Australia and Europe. Policy-compliant, evidence-led, no guaranteed placements.</p>
+<nav aria-label="Footer"><a href="#audit">AI Visibility</a><a href="#services">Services</a><a href="./ai-automation/">AI Automation</a><a href="./website-design/">Website Design</a><a href="./work/">Our Work</a><a href="./how-it-works/">How It Works</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a><a href="#contact">Start an enquiry</a></nav>
 <p class="micro">© <span data-year></span> CiteAnvil. AI search visibility, measured honestly.</p>
 </div></footer>
 
