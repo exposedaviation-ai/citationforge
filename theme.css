@@ -78,3 +78,8 @@ h1,h2,h3,h4,h5,h6,strong{color:#f4f1ea}
 .consultation-note,.demo-disclosure{background:rgba(232,163,61,.14);border-left:3px solid #e8a33d;color:#e6dfd0}
 .consultation-form input::placeholder,.consultation-form textarea::placeholder,.demo-panel input::placeholder{color:#c9c2b2;opacity:1}
 @media(max-width:1080px){.primary-nav,.web-nav nav a:not(.btn),.work-nav nav a:not(.btn){display:none}}
+
+/* Sprint PR1: dedicated FAQ sections (#14) */
+.ca-faq details{border:1px solid #2a2e35;border-radius:14px;padding:18px 20px;background:#14161a;margin:0 0 12px}
+.ca-faq summary{cursor:pointer;font-weight:800;color:#f4f1ea}
+.ca-faq details p{color:#c9c2b2;line-height:1.7;margin:.6rem 0 0}
