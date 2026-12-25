@@ -32,8 +32,8 @@ h1 em{color:var(--accent);font-style:normal}
 section{padding:72px 0;border-top:1px solid var(--line)}
 h2{font-size:clamp(1.9rem,4vw,2.8rem);line-height:1.12;margin:.2em 0 .45em;letter-spacing:-.015em}
 h3{font-size:1.2rem;margin:.2em 0 .4em}.sub{color:var(--muted);max-width:48rem;font-size:1.05rem}
-.grid{display:grid;gap:18px}.grid.c3{grid-template-columns:repeat(3,1fr)}.grid.c2{grid-template-columns:repeat(2,1fr)}
-@media(max-width:860px){.grid.c3,.grid.c2{grid-template-columns:1fr}.nav nav{display:none}}
+.grid{display:grid;gap:18px}.grid.c3{grid-template-columns:repeat(3,1fr)}.grid.c2{grid-template-columns:repeat(2,1fr)}.grid.c4{grid-template-columns:repeat(4,1fr)}@media(max-width:980px){.grid.c4{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:860px){.grid.c3,.grid.c2,.grid.c4{grid-template-columns:1fr}.nav nav{display:none}}
 .card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:26px}
 .card .tag{color:var(--accent2);font-weight:800;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase}
 .card p,.card li{color:var(--muted)}ul{padding-left:1.15rem}li{margin:.35em 0}
@@ -56,7 +56,7 @@ footer{border-top:1px solid var(--line);padding:44px 0 60px;color:var(--muted)}
 <header><div class="wrap nav">
 <a class="logo" href="#top" aria-label="CiteAnvil home"><span class="logo-mark" aria-hidden="true">[•]</span><span class="logo-text"><span class="logo-name">CiteAnvil</span><br><span class="logo-sub">AI &amp; Digital Growth Agency</span></span></a>
 <nav aria-label="Primary">
-<a href="#audit">AI Visibility</a><a href="#services">Services</a><a href="./ai-automation/">AI Automation</a><a href="./website-design/">Website Design</a><a href="./work/">Our Work</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a>
+<a href="#audit">AI Visibility</a><a href="#services">Services</a><a href="./ai-automation/">AI Automation</a><a href="./website-design/">Website Design</a><a href="./work/">Our Work</a><a href="./how-it-works/">How It Works</a><a href="#pricing">Pricing</a><a href="#faq">FAQ</a>
 </nav>
 <a class="btn" href="#mini-check">Free mini-check</a>
 </div></header>
@@ -184,13 +184,26 @@ footer{border-top:1px solid var(--line);padding:44px 0 60px;color:var(--muted)}
 
 <section id="process"><div class="wrap">
 <p class="kicker">Process</p>
-<h2>The CitationForge method: prompts to proof.</h2>
+<h2>The CiteAnvil method: prompts to proof.</h2>
 <div class="grid c2 steps" style="margin-top:30px">
 <div class="card step"><h3>Prompts</h3><p>Buyer questions from your real enquiries, frozen into a test set for your market — not AI-generated prompt lists.</p></div>
 <div class="card step"><h3>Answers &amp; sources</h3><p>Each question run repeatedly across engines. Raw answers, cited sources and wrong facts, shown in full.</p></div>
 <div class="card step"><h3>Fixes</h3><p>You approve, we implement: pages, structured data, profiles and citations that AI can retrieve and trust.</p></div>
 <div class="card step"><h3>Re-test</h3><p>The same frozen questions re-run at 30/60/90 days. Always, sometimes or never cited — movement you can verify.</p></div>
 </div>
+</div></section>
+
+<section id="how-it-works"><div class="wrap">
+<p class="kicker">How CiteAnvil fixes it</p>
+<h2>We don’t just recommend. We fix it for you.</h2>
+<p class="sub">The audit shows exactly why AI isn’t naming you. Then we fix every item on that list — technical crawlability, structured data, answer-first pages, brand authority, profiles and citations — and re-audit to prove it worked. Monitoring is not marketing. We do the work.</p>
+<div class="grid c4" style="margin-top:30px">
+<div class="card"><p class="tag">Diagnose</p><h3>Visibility Snapshot</h3><p class="price">£295 <small>credited</small></p><p>How AI answers name, cite and describe you, with wrong facts logged and top fixes ranked.</p></div>
+<div class="card"><p class="tag">Measure fully</p><h3>AI Visibility Audit</h3><p class="price">£595 <small>founding · standard £750</small></p><p>Full 44-criteria assessment, competitor benchmark, buyer-question testing and a sequenced roadmap.</p></div>
+<div class="card featured"><p class="tag">We implement</p><h3>Citation Sprint</h3><p class="price">from £1,250</p><p>You approve, we implement under your access — or hand your developer a precise fix pack. Then we re-audit.</p></div>
+<div class="card"><p class="tag">Stay cited</p><h3>Visibility Partner</h3><p class="price">£795<small>/month founding, then £995</small></p><p>Monthly re-scans, citation monitoring, content and fixes as platforms and competitors shift.</p></div>
+</div>
+<p style="margin-top:24px"><a class="btn" href="./how-it-works/">See how CiteAnvil fixes it →</a></p>
 </div></section>
 
 <section id="faq"><div class="wrap">
@@ -235,7 +248,7 @@ footer{border-top:1px solid var(--line);padding:44px 0 60px;color:var(--muted)}
 
 <footer><div class="wrap">
 <p><span class="logo-mark" aria-hidden="true" style="display:inline-grid;vertical-align:middle;margin-right:9px">[•]</span><strong style="color:var(--ink)">CiteAnvil</strong> <span style="color:var(--accent2)">AI &amp; Digital Growth Agency</span> — Be the Answer. Earn the Citation.</p>
-<p>AI visibility, automation and website services for businesses in the UK, USA, Canada, Australia and Europe. Policy-compliant, evidence-led, no guaranteed placements.</p><p><a href="#services">Services</a> · <a href="./ai-automation/">AI Automation</a> · <a href="./website-design/">Website Services</a> · <a href="./work/">Our Work</a> · <a href="#contact">Start an enquiry</a></p>
+<p>AI visibility, automation and website services for businesses in the UK, USA, Canada, Australia and Europe. Policy-compliant, evidence-led, no guaranteed placements.</p><p><a href="#services">Services</a> · <a href="./ai-automation/">AI Automation</a> · <a href="./website-design/">Website Services</a> · <a href="./work/">Our Work</a> · <a href="./how-it-works/">How It Works</a> · <a href="#contact">Start an enquiry</a></p>
 <p class="micro">© <span data-year></span> CiteAnvil. AI search visibility, measured honestly.</p>
 </div></footer>
 

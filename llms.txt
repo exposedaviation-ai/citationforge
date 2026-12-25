@@ -9,6 +9,7 @@ CiteAnvil serves businesses in the UK, Canada, Australia, Eurozone countries and
 - [AI Search Visibility](https://citeanvil.pages.dev/): AI visibility audits, AEO/GEO and technical optimisation, structured data, and Google Business Profile / local search for eligible businesses.
 - [AI Automation & Business Systems](https://citeanvil.pages.dev/ai-automation/): AI agents and customer assistants, lead/CRM/sales automation, and workflow and follow-up systems. Automation Audit £295 credited.
 - [Website Design & Development](https://citeanvil.pages.dev/website-design/): Corporate, e-commerce and portfolio websites plus answer-ready service and proof pages. Landing page from £695, business website from £1,495.
+- [How CiteAnvil Fixes It](https://citeanvil.pages.dev/how-it-works/): The done-for-you resolution model — Snapshot diagnosis, full Audit, Citation Sprint implementation (technical fixes, schema, AEO/GEO rewrites, brand authority, llms.txt/crawler policy, GBP where eligible) with re-audit proof, and Visibility Partner ongoing support. Monitoring is not marketing; CiteAnvil implements the fixes.
 - [Selected Work](https://citeanvil.pages.dev/work/): Websites and systems CiteAnvil has shipped, and the standards behind them.
 - [Automation Demonstrations](https://citeanvil.pages.dev/ai-automation/demos/): Interactive prototypes showing how CiteAnvil approaches lead management, customer support and workflow automation. Demonstration mode; sample data only.
 
