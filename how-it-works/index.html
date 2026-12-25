@@ -14,7 +14,7 @@
 {"@context":"https://schema.org","@type":"ProfessionalService","name":"CiteAnvil","slogan":"Be the Answer. Earn the Citation.","description":"Done-for-you AI search visibility: audits, implementation sprints and ongoing partner support, plus AI automation, website design and Google Business Profile services.","areaServed":["GB","CA","AU","DE","FR","NL","IE","ES","IT","US"],"makesOffer":[{"@type":"Offer","name":"Visibility Snapshot","price":"295","priceCurrency":"GBP"},{"@type":"Offer","name":"AI Visibility Audit","price":"595","priceCurrency":"GBP"},{"@type":"Offer","name":"Citation Sprint","price":"1250","priceCurrency":"GBP"},{"@type":"Offer","name":"Visibility Partner","price":"795","priceCurrency":"GBP"}]}
 </script>
 <style>
-:root{--bg:#0c0d0f;--panel:#14161a;--panel2:#1a1d22;--ink:#f4f1ea;--muted:#b8b2a6;--line:#2a2e35;--accent:#e8a33d;--accent2:#ffcf87;--good:#7fd08a;--radius:18px;--max:1160px}
+:root{--bg:#0c0d0f;--panel:#14161a;--panel2:#1a1d22;--ink:#f4f1ea;--muted:#c9c2b2;--line:#2a2e35;--accent:#e8a33d;--accent2:#ffcf87;--good:#7fd08a;--radius:18px;--max:1160px}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.65 system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
 a{color:var(--accent2)}.wrap{max-width:var(--max);margin:0 auto;padding:0 22px}
 header{position:sticky;top:0;z-index:20;background:rgba(12,13,15,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
@@ -53,6 +53,22 @@ footer{border-top:1px solid var(--line);padding:44px 0 60px;color:var(--muted)}
 footer nav{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;margin:14px 0}footer nav a{color:var(--accent2);text-decoration:none;font-weight:600;font-size:.92rem}
 @media(max-width:980px){.grid.c4{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:860px){.grid.c3,.grid.c2,.grid.c4{grid-template-columns:1fr}.nav nav{display:none}table{display:block;overflow-x:auto}}
+
+/* Header single-line + footer/contrast QA fix 2026-12-25 */
+header .wrap{max-width:1240px}
+.nav{flex-wrap:nowrap;gap:14px;padding:12px 0}
+.logo{flex:none}.logo-mark{flex:none}.logo-text,.logo-name,.logo-sub{white-space:nowrap}
+.logo-sub{font-size:.68rem}
+.nav nav{flex-wrap:nowrap;gap:14px}
+.nav nav a{font-size:.88rem;white-space:nowrap}
+.nav>.btn{white-space:nowrap;flex:none;padding:10px 16px;font-size:.92rem}
+footer nav{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;margin:14px 0}
+footer nav a{color:var(--accent2);text-decoration:none;font-weight:600;font-size:.92rem}
+footer nav a:hover{color:var(--ink);text-decoration:underline}
+footer .micro{color:#c9c2b2}
+input::placeholder,textarea::placeholder{color:#c9c2b2;opacity:1}
+@media(max-width:1080px){.nav nav{display:none}}
+@media(max-width:680px){.logo-sub{font-size:.62rem}.nav>.btn{padding:8px 12px;font-size:.85rem}}
 </style>
 </head>
 <body>
@@ -167,7 +183,8 @@ footer nav{display:flex;flex-wrap:wrap;gap:.6rem 1.4rem;margin:14px 0}footer nav
 </main>
 
 <footer><div class="wrap">
-<p><span class="logo-mark" aria-hidden="true" style="display:inline-grid;vertical-align:middle;margin-right:9px">[•]</span><strong style="color:var(--ink)">CiteAnvil</strong> <span style="color:var(--accent2)">AI &amp; Digital Growth Agency</span> — Be the Answer. Earn the Citation.</p>
+<p><a class="logo" href="../" aria-label="CiteAnvil home"><span class="logo-mark" aria-hidden="true">[•]</span><span class="logo-text"><span class="logo-name">CiteAnvil</span><br><span class="logo-sub">AI &amp; Digital Growth Agency</span></span></a></p>
+<p>Be the Answer. Earn the Citation.</p>
 <p>AI visibility, automation and website services for businesses in the UK, Canada, Australia, Europe and the USA. Policy-compliant, evidence-led, no guaranteed placements.</p>
 <nav aria-label="Footer"><a href="../#audit">AI Visibility</a><a href="../#services">Services</a><a href="../ai-automation/">AI Automation</a><a href="../website-design/">Website Design</a><a href="../work/">Our Work</a><a href="./">How It Works</a><a href="../#pricing">Pricing</a><a href="../#faq">FAQ</a><a href="#contact">Start an enquiry</a></nav>
 <p class="micro">© <span data-year>2026</span> CiteAnvil. AI search visibility, measured honestly.</p>
